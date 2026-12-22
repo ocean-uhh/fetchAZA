@@ -26,6 +26,7 @@ myst-parser>=4.0.1
 # Testing
 pytest>=9.1.1
 pytest-cov>=7.1.0  # optional, if you use coverage
+pytest-timeout>=2.3
 
 # Code quality
 black>=26.5.1

@@ -92,3 +92,9 @@ ignore = [
   "PLR0913", # too many arguments
   "C901",    # complexity
 ]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# --timeout turns a runaway test into a per-test failure instead of stalling the job;
+# the "thread" method also works on Windows.
+addopts = "--timeout=300 --timeout-method=thread"
