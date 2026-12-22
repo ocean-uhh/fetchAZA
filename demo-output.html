@@ -16,11 +16,11 @@
       <script src="_static/jquery.js?v=5d32c60e"></script>
       <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="_static/documentation_options.js?v=1812e922"></script>
-      <script src="_static/doctools.js?v=9bcbadda"></script>
-      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
       <script>window.MathJax = {"chtml": {"mtextInheritFont": "true"}, "mathjax_path": "https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js?config=TeX-AMS-MML_HTMLorMML", "tex": {"inlineMath": [["$", "$"], ["\\(", "\\)"]], "processEscapes": true}, "options": {"ignoreHtmlClass": "tex2jax_ignore|mathjax_ignore|document", "processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
-      <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
@@ -148,11 +148,11 @@
 <span class="n">_log</span> <span class="o">=</span> <span class="n">logging</span><span class="o">.</span><span class="n">getLogger</span><span class="p">(</span><span class="vm">__name__</span><span class="p">)</span>
 
 <span class="c1"># Specify the path for writing datafiles</span>
-<span class="n">data_path</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">parent_dir</span><span class="p">,</span> <span class="s1">&#39;data&#39;</span><span class="p">)</span>
-<span class="n">fig_path</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">parent_dir</span><span class="p">,</span> <span class="s1">&#39;figures&#39;</span><span class="p">)</span>
+<span class="n">data_path</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">parent_dir</span><span class="p">,</span> <span class="s1">'data'</span><span class="p">)</span>
+<span class="n">fig_path</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">parent_dir</span><span class="p">,</span> <span class="s1">'figures'</span><span class="p">)</span>
 
-<span class="n">warnings</span><span class="o">.</span><span class="n">filterwarnings</span><span class="p">(</span><span class="s2">&quot;ignore&quot;</span><span class="p">,</span> <span class="n">message</span><span class="o">=</span><span class="s2">&quot;In a future version of xarray decode_timedelta will default to False rather than None. To silence this warning, set decode_timedelta to True, False, or a &#39;CFTimedeltaCoder&#39; instance.&quot;</span><span class="p">)</span>
-<span class="n">warnings</span><span class="o">.</span><span class="n">filterwarnings</span><span class="p">(</span><span class="s2">&quot;ignore&quot;</span><span class="p">,</span> <span class="n">category</span><span class="o">=</span><span class="n">xr</span><span class="o">.</span><span class="n">SerializationWarning</span><span class="p">,</span> <span class="n">message</span><span class="o">=</span><span class="s2">&quot;SerializationWarning: Can&#39;t decode floating point timedelta to &#39;s&#39; without precision loss, decoding to &#39;ns&#39; instead. To silence this warning use time_unit=&#39;ns&#39; in call to decoding function.&quot;</span><span class="p">)</span>
+<span class="n">warnings</span><span class="o">.</span><span class="n">filterwarnings</span><span class="p">(</span><span class="s2">"ignore"</span><span class="p">,</span> <span class="n">message</span><span class="o">=</span><span class="s2">"In a future version of xarray decode_timedelta will default to False rather than None. To silence this warning, set decode_timedelta to True, False, or a 'CFTimedeltaCoder' instance."</span><span class="p">)</span>
+<span class="n">warnings</span><span class="o">.</span><span class="n">filterwarnings</span><span class="p">(</span><span class="s2">"ignore"</span><span class="p">,</span> <span class="n">category</span><span class="o">=</span><span class="n">xr</span><span class="o">.</span><span class="n">SerializationWarning</span><span class="p">,</span> <span class="n">message</span><span class="o">=</span><span class="s2">"SerializationWarning: Can't decode floating point timedelta to 's' without precision loss, decoding to 'ns' instead. To silence this warning use time_unit='ns' in call to decoding function."</span><span class="p">)</span>
 <br/></pre></div>
 </div>
 </div>
@@ -162,23 +162,23 @@
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[2]:
 </pre></div>
 </div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fn</span> <span class="o">=</span> <span class="s1">&#39;sample_data.csv&#39;</span>
-<span class="n">STN</span> <span class="o">=</span> <span class="s1">&#39;sample&#39;</span>
-<span class="n">deploy_date</span> <span class="o">=</span> <span class="s1">&#39;2023-02-27&#39;</span>
-<span class="n">recovery_date</span> <span class="o">=</span> <span class="s1">&#39;2023-03-08T08:00:00&#39;</span>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fn</span> <span class="o">=</span> <span class="s1">'sample_data.csv'</span>
+<span class="n">STN</span> <span class="o">=</span> <span class="s1">'sample'</span>
+<span class="n">deploy_date</span> <span class="o">=</span> <span class="s1">'2023-02-27'</span>
+<span class="n">recovery_date</span> <span class="o">=</span> <span class="s1">'2023-03-08T08:00:00'</span>
 <span class="n">latitude</span> <span class="o">=</span> <span class="mf">26.5</span>
 <span class="n">longitude</span> <span class="o">=</span> <span class="o">-</span><span class="mf">76.75</span>
 <span class="n">water_depth</span> <span class="o">=</span> <span class="o">-</span><span class="mi">3800</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Calling convertAZA with overwrite=True...&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;This should NOT prompt for overwrite confirmation.&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Calling convertAZA with overwrite=True..."</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"This should NOT prompt for overwrite confirmation."</span><span class="p">)</span>
 
 <span class="c1"># Force reload the module to pick up any changes</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">importlib</span>
 <span class="n">importlib</span><span class="o">.</span><span class="n">reload</span><span class="p">(</span><span class="n">convertAZA</span><span class="p">)</span>
 
 <span class="c1"># Test the overwrite parameter directly first</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;convertAZA function defaults: </span><span class="si">{</span><span class="n">convertAZA</span><span class="o">.</span><span class="n">convertAZA</span><span class="o">.</span><span class="vm">__defaults__</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"convertAZA function defaults: </span><span class="si">{</span><span class="n">convertAZA</span><span class="o">.</span><span class="n">convertAZA</span><span class="o">.</span><span class="vm">__defaults__</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
 <span class="n">ds_pressure</span><span class="p">,</span> <span class="n">ds_AZA</span> <span class="o">=</span> <span class="n">convertAZA</span><span class="o">.</span><span class="n">convertAZA</span><span class="p">(</span>
     <span class="n">data_path</span><span class="p">,</span>
@@ -193,7 +193,7 @@
     <span class="n">overwrite</span><span class="o">=</span><span class="kc">True</span>
 <span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Function completed successfully!&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Function completed successfully!"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -252,18 +252,18 @@ convertAZA function defaults: (&#39;sample&#39;, &#39;2000-01-01&#39;, &#39;2099
 <div class="output_area docutils container">
 <div class="highlight"><pre>
 /home/runner/work/fetchAZA/fetchAZA/data/sample_data*.nc
-/home/runner/work/fetchAZA/fetchAZA/data/sample_data_TMP.nc
+/home/runner/work/fetchAZA/fetchAZA/data/sample_data_DQZ.nc
 /home/runner/work/fetchAZA/fetchAZA/data/sample_data_KLR.nc
 /home/runner/work/fetchAZA/fetchAZA/data/sample_data_INC.nc
+/home/runner/work/fetchAZA/fetchAZA/data/sample_data_TMP.nc
 /home/runner/work/fetchAZA/fetchAZA/data/sample_data_PIES.nc
 /home/runner/work/fetchAZA/fetchAZA/data/sample_data_AZAseq.nc
-/home/runner/work/fetchAZA/fetchAZA/data/sample_data_DQZ.nc
 Dataset AZAseq not included in combined datasets
-Deleting file: /home/runner/work/fetchAZA/fetchAZA/data/sample_data_TMP.nc
+Deleting file: /home/runner/work/fetchAZA/fetchAZA/data/sample_data_DQZ.nc
 Deleting file: /home/runner/work/fetchAZA/fetchAZA/data/sample_data_KLR.nc
 Deleting file: /home/runner/work/fetchAZA/fetchAZA/data/sample_data_INC.nc
+Deleting file: /home/runner/work/fetchAZA/fetchAZA/data/sample_data_TMP.nc
 Deleting file: /home/runner/work/fetchAZA/fetchAZA/data/sample_data_PIES.nc
-Deleting file: /home/runner/work/fetchAZA/fetchAZA/data/sample_data_DQZ.nc
 Function completed successfully!
 </pre></div></div>
 </div>
@@ -286,32 +286,32 @@ Function completed successfully!
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[3]:
 </pre></div>
 </div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fn</span> <span class="o">=</span> <span class="s1">&#39;sample_data.csv&#39;</span>
-<span class="n">STN</span> <span class="o">=</span> <span class="s1">&#39;sample&#39;</span>
-<span class="n">deploy_date</span> <span class="o">=</span> <span class="s1">&#39;2023-02-27&#39;</span>
-<span class="n">recovery_date</span> <span class="o">=</span> <span class="s1">&#39;2023-03-08T08:00:00&#39;</span>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fn</span> <span class="o">=</span> <span class="s1">'sample_data.csv'</span>
+<span class="n">STN</span> <span class="o">=</span> <span class="s1">'sample'</span>
+<span class="n">deploy_date</span> <span class="o">=</span> <span class="s1">'2023-02-27'</span>
+<span class="n">recovery_date</span> <span class="o">=</span> <span class="s1">'2023-03-08T08:00:00'</span>
 
 <span class="c1"># Process filename</span>
 <span class="n">file_path</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">data_path</span><span class="p">,</span> <span class="n">fn</span><span class="p">)</span>
-<span class="n">file_root</span> <span class="o">=</span> <span class="n">fn</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">&#39;.&#39;</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
+<span class="n">file_root</span> <span class="o">=</span> <span class="n">fn</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">'.'</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
 <span class="n">platform_id</span> <span class="o">=</span> <span class="n">file_root</span>
 <span class="n">today</span> <span class="o">=</span> <span class="n">datetime</span><span class="o">.</span><span class="n">datetime</span><span class="o">.</span><span class="n">now</span><span class="p">()</span>
-<span class="n">start_time</span> <span class="o">=</span> <span class="n">today</span><span class="o">.</span><span class="n">strftime</span><span class="p">(</span><span class="s2">&quot;%Y%m</span><span class="si">%d</span><span class="s2">T%H&quot;</span><span class="p">)</span>
+<span class="n">start_time</span> <span class="o">=</span> <span class="n">today</span><span class="o">.</span><span class="n">strftime</span><span class="p">(</span><span class="s2">"%Y%m</span><span class="si">%d</span><span class="s2">T%H"</span><span class="p">)</span>
 
 <span class="c1"># Create a log file</span>
-<span class="n">log_file</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">data_path</span><span class="p">,</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">platform_id</span><span class="si">}</span><span class="s2">_</span><span class="si">{</span><span class="n">start_time</span><span class="si">}</span><span class="s2">_read.log&quot;</span><span class="p">)</span>
+<span class="n">log_file</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">data_path</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">platform_id</span><span class="si">}</span><span class="s2">_</span><span class="si">{</span><span class="n">start_time</span><span class="si">}</span><span class="s2">_read.log"</span><span class="p">)</span>
 <span class="n">logf_with_path</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">data_path</span><span class="p">,</span> <span class="n">log_file</span><span class="p">)</span>
 <span class="n">logging</span><span class="o">.</span><span class="n">basicConfig</span><span class="p">(</span>
     <span class="n">filename</span><span class="o">=</span><span class="n">logf_with_path</span><span class="p">,</span>
-    <span class="n">encoding</span><span class="o">=</span><span class="s1">&#39;utf-8&#39;</span><span class="p">,</span>
-    <span class="nb">format</span><span class="o">=</span><span class="s2">&quot;</span><span class="si">%(asctime)s</span><span class="s2"> </span><span class="si">%(levelname)-8s</span><span class="s2"> </span><span class="si">%(funcName)s</span><span class="s2"> </span><span class="si">%(message)s</span><span class="s2">&quot;</span><span class="p">,</span>
-    <span class="n">filemode</span><span class="o">=</span><span class="s2">&quot;w&quot;</span><span class="p">,</span> <span class="c1"># &#39;w&#39; to overwrite, &#39;a&#39; to append</span>
+    <span class="n">encoding</span><span class="o">=</span><span class="s1">'utf-8'</span><span class="p">,</span>
+    <span class="nb">format</span><span class="o">=</span><span class="s2">"</span><span class="si">%(asctime)s</span><span class="s2"> </span><span class="si">%(levelname)-8s</span><span class="s2"> </span><span class="si">%(funcName)s</span><span class="s2"> </span><span class="si">%(message)s</span><span class="s2">"</span><span class="p">,</span>
+    <span class="n">filemode</span><span class="o">=</span><span class="s2">"w"</span><span class="p">,</span> <span class="c1"># 'w' to overwrite, 'a' to append</span>
     <span class="n">level</span><span class="o">=</span><span class="n">logging</span><span class="o">.</span><span class="n">INFO</span><span class="p">,</span>
-    <span class="n">datefmt</span><span class="o">=</span><span class="s2">&quot;%Y%m</span><span class="si">%d</span><span class="s2">T%H%M%S&quot;</span><span class="p">,</span>
+    <span class="n">datefmt</span><span class="o">=</span><span class="s2">"%Y%m</span><span class="si">%d</span><span class="s2">T%H%M%S"</span><span class="p">,</span>
     <span class="n">force</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
     <span class="p">)</span>
-<span class="n">_log</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="s1">&#39;Reading AZA from CSV to netCDF&#39;</span><span class="p">)</span>
-<span class="n">_log</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="s1">&#39;Processing data from: </span><span class="si">%s</span><span class="s1">&#39;</span><span class="p">,</span> <span class="n">file_path</span><span class="p">)</span>
+<span class="n">_log</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="s1">'Reading AZA from CSV to netCDF'</span><span class="p">)</span>
+<span class="n">_log</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="s1">'Processing data from: </span><span class="si">%s</span><span class="s1">'</span><span class="p">,</span> <span class="n">file_path</span><span class="p">)</span>
 
 
 <span class="c1"># Process the CSV file and create xarray datasets containing the data</span>
@@ -401,12 +401,12 @@ Function completed successfully!
 <div class="output_area docutils container">
 <div class="highlight"><pre>
 /home/runner/work/fetchAZA/fetchAZA/data/sample_data*.nc
-/home/runner/work/fetchAZA/fetchAZA/data/sample_data_TMP.nc
+/home/runner/work/fetchAZA/fetchAZA/data/sample_data_DQZ.nc
 /home/runner/work/fetchAZA/fetchAZA/data/sample_data_KLR.nc
 /home/runner/work/fetchAZA/fetchAZA/data/sample_data_INC.nc
+/home/runner/work/fetchAZA/fetchAZA/data/sample_data_TMP.nc
 /home/runner/work/fetchAZA/fetchAZA/data/sample_data_PIES.nc
 /home/runner/work/fetchAZA/fetchAZA/data/sample_data_AZAseq.nc
-/home/runner/work/fetchAZA/fetchAZA/data/sample_data_DQZ.nc
 Dataset AZAseq not included in combined datasets
 </pre></div></div>
 </div>
@@ -442,37 +442,67 @@ Dataset AZAseq not included in combined datasets
 <style>/* CSS stylesheet for displaying xarray objects in notebooks */
 
 :root {
+  /* VS Code: tint the rows with a bit of the text color, which works for light
+     and dark themes. Invalid, and so ignored below, outside of VS Code. */
+  --xr-vscode-row-even: color-mix(
+    in srgb,
+    var(--vscode-editor-foreground) 3%,
+    var(--vscode-editor-background)
+  );
+  --xr-vscode-row-odd: color-mix(
+    in srgb,
+    var(--vscode-editor-foreground) 7%,
+    var(--vscode-editor-background)
+  );
   --xr-font-color0: var(
-    --jp-content-font-color0,
-    var(--pst-color-text-base rgba(0, 0, 0, 1))
+    --vscode-editor-foreground,
+    var(--jp-content-font-color0, var(--pst-color-text-base, rgba(0, 0, 0, 1)))
   );
   --xr-font-color2: var(
-    --jp-content-font-color2,
-    var(--pst-color-text-base, rgba(0, 0, 0, 0.54))
+    --vscode-descriptionForeground,
+    var(
+      --jp-content-font-color2,
+      var(--pst-color-text-base, rgba(0, 0, 0, 0.54))
+    )
   );
   --xr-font-color3: var(
-    --jp-content-font-color3,
-    var(--pst-color-text-base, rgba(0, 0, 0, 0.38))
+    --vscode-disabledForeground,
+    var(
+      --jp-content-font-color3,
+      var(--pst-color-text-base, rgba(0, 0, 0, 0.38))
+    )
   );
   --xr-border-color: var(
-    --jp-border-color2,
-    hsl(from var(--pst-color-on-background, white) h s calc(l - 10))
+    --vscode-panel-border,
+    var(
+      --jp-border-color2,
+      hsl(from var(--pst-color-on-background, white) h s calc(l - 10))
+    )
   );
   --xr-disabled-color: var(
-    --jp-layout-color3,
-    hsl(from var(--pst-color-on-background, white) h s calc(l - 40))
+    --vscode-disabledForeground,
+    var(
+      --jp-layout-color3,
+      hsl(from var(--pst-color-on-background, white) h s calc(l - 40))
+    )
   );
   --xr-background-color: var(
-    --jp-layout-color0,
-    var(--pst-color-on-background, white)
+    --vscode-editor-background,
+    var(--jp-layout-color0, var(--pst-color-on-background, white))
   );
   --xr-background-color-row-even: var(
-    --jp-layout-color1,
-    hsl(from var(--pst-color-on-background, white) h s calc(l - 5))
+    --xr-vscode-row-even,
+    var(
+      --jp-layout-color1,
+      hsl(from var(--pst-color-on-background, white) h s calc(l - 5))
+    )
   );
   --xr-background-color-row-odd: var(
-    --jp-layout-color2,
-    hsl(from var(--pst-color-on-background, white) h s calc(l - 15))
+    --xr-vscode-row-odd,
+    var(
+      --jp-layout-color2,
+      hsl(from var(--pst-color-on-background, white) h s calc(l - 15))
+    )
   );
 }
 
@@ -481,36 +511,57 @@ html[data-theme="dark"],
 body[data-theme="dark"],
 body.vscode-dark {
   --xr-font-color0: var(
-    --jp-content-font-color0,
-    var(--pst-color-text-base, rgba(255, 255, 255, 1))
+    --vscode-editor-foreground,
+    var(
+      --jp-content-font-color0,
+      var(--pst-color-text-base, rgba(255, 255, 255, 1))
+    )
   );
   --xr-font-color2: var(
-    --jp-content-font-color2,
-    var(--pst-color-text-base, rgba(255, 255, 255, 0.54))
+    --vscode-descriptionForeground,
+    var(
+      --jp-content-font-color2,
+      var(--pst-color-text-base, rgba(255, 255, 255, 0.54))
+    )
   );
   --xr-font-color3: var(
-    --jp-content-font-color3,
-    var(--pst-color-text-base, rgba(255, 255, 255, 0.38))
+    --vscode-disabledForeground,
+    var(
+      --jp-content-font-color3,
+      var(--pst-color-text-base, rgba(255, 255, 255, 0.38))
+    )
   );
   --xr-border-color: var(
-    --jp-border-color2,
-    hsl(from var(--pst-color-on-background, #111111) h s calc(l + 10))
+    --vscode-panel-border,
+    var(
+      --jp-border-color2,
+      hsl(from var(--pst-color-on-background, #111111) h s calc(l + 10))
+    )
   );
   --xr-disabled-color: var(
-    --jp-layout-color3,
-    hsl(from var(--pst-color-on-background, #111111) h s calc(l + 40))
+    --vscode-disabledForeground,
+    var(
+      --jp-layout-color3,
+      hsl(from var(--pst-color-on-background, #111111) h s calc(l + 40))
+    )
   );
   --xr-background-color: var(
-    --jp-layout-color0,
-    var(--pst-color-on-background, #111111)
+    --vscode-editor-background,
+    var(--jp-layout-color0, var(--pst-color-on-background, #111111))
   );
   --xr-background-color-row-even: var(
-    --jp-layout-color1,
-    hsl(from var(--pst-color-on-background, #111111) h s calc(l + 5))
+    --xr-vscode-row-even,
+    var(
+      --jp-layout-color1,
+      hsl(from var(--pst-color-on-background, #111111) h s calc(l + 5))
+    )
   );
   --xr-background-color-row-odd: var(
-    --jp-layout-color2,
-    hsl(from var(--pst-color-on-background, #111111) h s calc(l + 15))
+    --xr-vscode-row-odd,
+    var(
+      --jp-layout-color2,
+      hsl(from var(--pst-color-on-background, #111111) h s calc(l + 15))
+    )
   );
 }
 
@@ -663,6 +714,20 @@ body.vscode-dark {
   grid-column: 2 / -1;
 }
 
+/* leave the icon columns for the toggles of all attributes and data */
+.xr-section-inline-details.xr-has-toggle-all {
+  grid-column: 2 / 5;
+}
+
+.xr-all-attrs-in + label,
+.xr-all-data-in + label {
+  padding: 4px 1px 0;
+}
+
+.xr-section-summary-in:not(:checked) ~ input + label {
+  visibility: hidden;
+}
+
 .xr-section-details {
   grid-column: 1 / -1;
   margin-top: 4px;
@@ -805,6 +870,15 @@ body.vscode-dark {
   display: contents;
 }
 
+/* row color, also used by hovered attribute names in the expanded attributes */
+.xr-var-item {
+  --xr-row-color: var(--xr-background-color-row-even);
+}
+
+.xr-var-list > li:nth-child(odd) {
+  --xr-row-color: var(--xr-background-color-row-odd);
+}
+
 .xr-var-item > div,
 .xr-var-item label,
 .xr-var-item > .xr-var-name span {
@@ -873,8 +947,8 @@ body.vscode-dark {
 .xr-index-data {
   display: none;
   border-top: 2px dotted var(--xr-background-color);
-  padding-bottom: 20px !important;
-  padding-top: 10px !important;
+  padding-bottom: 6px !important;
+  padding-top: 4px !important;
 }
 
 .xr-var-attrs-in + label,
@@ -889,6 +963,37 @@ body.vscode-dark {
   display: block;
 }
 
+/* the toggles of a section invert the shown attributes and data of all items */
+.xr-all-attrs-in:checked
+  ~ .xr-section-details
+  .xr-var-attrs-in:enabled:not(:checked)
+  ~ .xr-var-attrs,
+.xr-all-data-in:checked
+  ~ .xr-section-details
+  .xr-var-data-in:not(:checked)
+  ~ .xr-var-data,
+.xr-all-data-in:checked
+  ~ .xr-section-details
+  .xr-index-data-in:not(:checked)
+  ~ .xr-index-data {
+  display: block;
+}
+
+.xr-all-attrs-in:checked
+  ~ .xr-section-details
+  .xr-var-attrs-in:checked
+  ~ .xr-var-attrs,
+.xr-all-data-in:checked
+  ~ .xr-section-details
+  .xr-var-data-in:checked
+  ~ .xr-var-data,
+.xr-all-data-in:checked
+  ~ .xr-section-details
+  .xr-index-data-in:checked
+  ~ .xr-index-data {
+  display: none;
+}
+
 .xr-var-data > table {
   float: right;
 }
@@ -897,6 +1002,11 @@ body.vscode-dark {
 .xr-index-data > pre,
 .xr-var-data > table > tbody > tr {
   background-color: transparent !important;
+}
+
+.xr-var-data > pre,
+.xr-index-data > pre {
+  margin: 0 !important;
 }
 
 .xr-var-name span,
@@ -921,6 +1031,18 @@ dl.xr-attrs {
   grid-template-columns: 125px auto;
 }
 
+/* indent the attributes and data of a variable below its name, keeping the
+   attribute values aligned with the dimensions */
+.xr-var-attrs > dl.xr-attrs {
+  padding-left: 40px !important;
+  grid-template-columns: 110px auto;
+}
+
+.xr-var-data,
+.xr-index-data {
+  padding-left: 40px !important;
+}
+
 .xr-attrs dt,
 .xr-attrs dd {
   padding: 0;
@@ -933,11 +1055,12 @@ dl.xr-attrs {
 .xr-attrs dt {
   font-weight: normal;
   grid-column: 1;
+  color: var(--xr-font-color2);
 }
 
 .xr-attrs dt:hover span {
   display: inline-block;
-  background: var(--xr-background-color);
+  background: var(--xr-row-color, var(--xr-background-color));
   padding-right: 10px;
 }
 
@@ -961,29 +1084,83 @@ dl.xr-attrs {
 
 .xr-var-attrs-in:checked + label > .xr-icon-file-text2,
 .xr-var-data-in:checked + label > .xr-icon-database,
-.xr-index-data-in:checked + label > .xr-icon-database {
+.xr-index-data-in:checked + label > .xr-icon-database,
+.xr-all-attrs-in:checked + label > .xr-icon-file-text2,
+.xr-all-data-in:checked + label > .xr-icon-database,
+.xr-all-attrs-in:checked
+  ~ .xr-section-details
+  .xr-var-attrs-in:enabled:not(:checked)
+  + label
+  > .xr-icon-file-text2,
+.xr-all-data-in:checked
+  ~ .xr-section-details
+  .xr-var-data-in:not(:checked)
+  + label
+  > .xr-icon-database,
+.xr-all-data-in:checked
+  ~ .xr-section-details
+  .xr-index-data-in:not(:checked)
+  + label
+  > .xr-icon-database {
   color: var(--xr-font-color0);
   filter: drop-shadow(1px 1px 5px var(--xr-font-color2));
   stroke-width: 0.8px;
+}
+
+/* partial state of the toggles of a section, if single items are inverted */
+.xr-section-item:has(.xr-var-attrs-in:enabled:checked)
+  > .xr-all-attrs-in:checked
+  + label
+  > .xr-icon-file-text2,
+.xr-section-item:has(.xr-var-data-in:checked)
+  > .xr-all-data-in:checked
+  + label
+  > .xr-icon-database,
+.xr-section-item:has(.xr-index-data-in:checked)
+  > .xr-all-data-in:checked
+  + label
+  > .xr-icon-database {
+  filter: none;
+  stroke-width: 0;
+}
+
+.xr-all-attrs-in:checked
+  ~ .xr-section-details
+  .xr-var-attrs-in:checked
+  + label
+  > .xr-icon-file-text2,
+.xr-all-data-in:checked
+  ~ .xr-section-details
+  .xr-var-data-in:checked
+  + label
+  > .xr-icon-database,
+.xr-all-data-in:checked
+  ~ .xr-section-details
+  .xr-index-data-in:checked
+  + label
+  > .xr-icon-database {
+  color: inherit;
+  filter: none;
+  stroke-width: 0;
 }
 </style><pre class='xr-text-repr-fallback'>&lt;xarray.Dataset&gt; Size: 9kB
 Dimensions:               (TIME: 103)
 Coordinates:
   * TIME                  (TIME) datetime64[ns] 824B 2023-03-03T23:00:00 ... ...
 Data variables: (12/16)
-    LOG_TIME              (TIME) datetime64[ns] 824B 2023-03-03T23:00:11 ... ...
-    RETRIEVAL_TIME        (TIME) datetime64[ns] 824B 2025-02-18T15:14:42 ... ...
-    TIME_OF_FLIGHT_RMLE   (TIME) float64 824B 5.11 5.11 5.11 ... 5.148 5.146
-    TIME_OF_FLIGHT_XCORR  (TIME) float64 824B 5.11 5.11 5.109 ... 5.109 5.109
     HALFLIFE              (TIME) float32 412B 251.4 230.3 229.1 ... 345.3 335.9
+    LOG_TIME              (TIME) datetime64[ns] 824B 2023-03-03T23:00:11 ... ...
     MAGNITUDE             (TIME) float32 412B 6.903e+03 9.485e+03 ... 1.506e+03
+    PEAK_POSITION         (TIME) float32 412B 0.008512 0.008704 ... 0.007808
+    PITCH                 (TIME) float32 412B -1.875 -1.862 ... -1.853 -1.847
+    PRESSURE_DQZ          (TIME) float32 412B 3.919e+03 3.919e+03 ... 3.919e+03
     ...                    ...
-    PRETRIGGER_NOISE      (TIME) float32 412B 82.88 82.62 86.51 ... 64.36 65.5
-    RDIFF                 (TIME) float32 412B 178.6 183.0 169.2 ... 86.83 89.4
     ROLL                  (TIME) float32 412B -0.1813 -0.1906 ... -0.1844
     TEMPERATURE           (TIME) float32 412B 3.073 2.9 2.756 ... 2.372 2.378
     TEMPERATURE_DQZ       (TIME) float32 412B 5.63 4.87 4.27 ... 2.43 2.43 2.43
     TEMPERATURE_KLR       (TIME) float32 412B 7.012 5.885 4.936 ... 2.215 2.214
+    TIME_OF_FLIGHT_RMLE   (TIME) float64 824B 5.11 5.11 5.11 ... 5.148 5.146
+    TIME_OF_FLIGHT_XCORR  (TIME) float64 824B 5.11 5.11 5.109 ... 5.109 5.109
 Attributes:
     Calculation_Version_PIES:  3
     Index_DQZ:                 3
@@ -991,12 +1168,12 @@ Attributes:
     Index_KLR:                 5
     Index_PIES:                3
     Index_TMP:                 4
-    Serial Number:             0
+    Serial Number:             155399
     Serial_Number_DQZ:         155399
     Serial_Number_INC:         0
     Serial_Number_KLR:         1262636
     Serial_Number_TMP:         0
-    UID:                       007217</pre><div class='xr-wrap' style='display:none'><div class='xr-header'><div class='xr-obj-type'>xarray.Dataset</div></div><ul class='xr-sections'><li class='xr-section-item'><input id='section-c99562b0-414b-4627-adfe-1fbaed0909cd' class='xr-section-summary-in' type='checkbox' disabled /><label for='section-c99562b0-414b-4627-adfe-1fbaed0909cd' class='xr-section-summary'>Dimensions:</label><div class='xr-section-inline-details'><ul class='xr-dim-list'><li><span class='xr-has-index'>TIME</span>: 103</li></ul></div></li><li class='xr-section-item'><input id='section-2f627f7c-f155-49b4-9455-e1cd86afd050' class='xr-section-summary-in' type='checkbox' checked /><label for='section-2f627f7c-f155-49b4-9455-e1cd86afd050' class='xr-section-summary' title='Expand/collapse section'>Coordinates: <span>(1)</span></label><div class='xr-section-inline-details'></div><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>TIME</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>datetime64[ns]</div><div class='xr-var-preview xr-preview'>2023-03-03T23:00:00 ... 2023-03-...</div><input id='attrs-daada04d-d559-41a8-b372-a759482c888b' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-daada04d-d559-41a8-b372-a759482c888b' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-560ea572-b93d-43df-a751-de9d4c94795d' class='xr-var-data-in' type='checkbox'><label for='data-560ea572-b93d-43df-a751-de9d4c94795d' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([&#x27;2023-03-03T23:00:00.000000000&#x27;, &#x27;2023-03-04T00:00:00.000000000&#x27;,
+    UID:                       007217</pre><div class='xr-wrap' style='display:none'><div class='xr-header'><div class='xr-obj-type'>xarray.Dataset</div></div><ul class='xr-sections'><li class='xr-section-item'><input id='section-aab39f8d-25e1-4fc2-8784-09a6084983b8' class='xr-section-summary-in' type='checkbox' disabled /><label for='section-aab39f8d-25e1-4fc2-8784-09a6084983b8' class='xr-section-summary'>Dimensions:</label><div class='xr-section-inline-details'><ul class='xr-dim-list'><li><span class='xr-has-index'>TIME</span>: 103</li></ul></div></li><li class='xr-section-item'><input id='section-a5f1cf82-14f0-4d39-975f-b86963d56551' class='xr-section-summary-in' type='checkbox' checked /><label for='section-a5f1cf82-14f0-4d39-975f-b86963d56551' class='xr-section-summary' title='Expand/collapse section'>Coordinates: <span>(1)</span></label><div class='xr-section-inline-details xr-has-toggle-all'></div><input id='attrs-all-8f6ae7e3-c46a-4687-8394-b6ee08170d4f' class='xr-all-attrs-in' type='checkbox' disabled><label for='attrs-all-8f6ae7e3-c46a-4687-8394-b6ee08170d4f' title='Show/Hide all attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-all-79e463d0-dc0f-4e1e-9b61-0b3e604f83f6' class='xr-all-data-in' type='checkbox'><label for='data-all-79e463d0-dc0f-4e1e-9b61-0b3e604f83f6' title='Show/Hide all data reprs'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>TIME</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>datetime64[ns]</div><div class='xr-var-preview xr-preview'>2023-03-03T23:00:00 ... 2023-03-...</div><input id='attrs-747e7aa3-7e34-4cf1-9c90-af2ed4f966c1' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-747e7aa3-7e34-4cf1-9c90-af2ed4f966c1' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-c9906fa3-3af6-4224-bc0f-e39a9bd0d6e1' class='xr-var-data-in' type='checkbox'><label for='data-c9906fa3-3af6-4224-bc0f-e39a9bd0d6e1' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([&#x27;2023-03-03T23:00:00.000000000&#x27;, &#x27;2023-03-04T00:00:00.000000000&#x27;,
        &#x27;2023-03-04T01:00:00.000000000&#x27;, &#x27;2023-03-04T02:00:00.000000000&#x27;,
        &#x27;2023-03-04T03:00:00.000000000&#x27;, &#x27;2023-03-04T04:00:00.000000000&#x27;,
        &#x27;2023-03-04T05:00:00.000000000&#x27;, &#x27;2023-03-04T06:00:00.000000000&#x27;,
@@ -1047,7 +1224,24 @@ Attributes:
        &#x27;2023-03-07T23:00:00.000000000&#x27;, &#x27;2023-03-08T00:00:00.000000000&#x27;,
        &#x27;2023-03-08T01:00:00.000000000&#x27;, &#x27;2023-03-08T02:00:00.000000000&#x27;,
        &#x27;2023-03-08T03:00:00.000000000&#x27;, &#x27;2023-03-08T04:00:00.000000000&#x27;,
-       &#x27;2023-03-08T05:00:00.000000000&#x27;], dtype=&#x27;datetime64[ns]&#x27;)</pre></div></li></ul></div></li><li class='xr-section-item'><input id='section-470bbe94-b594-4c5c-bacd-dc2c42d759e2' class='xr-section-summary-in' type='checkbox' /><label for='section-470bbe94-b594-4c5c-bacd-dc2c42d759e2' class='xr-section-summary' title='Expand/collapse section'>Data variables: <span>(16)</span></label><div class='xr-section-inline-details'></div><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span>LOG_TIME</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>datetime64[ns]</div><div class='xr-var-preview xr-preview'>2023-03-03T23:00:11 ... 2023-03-...</div><input id='attrs-ba6e847c-ecb6-4341-8fe7-9bcbe4bcfd90' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-ba6e847c-ecb6-4341-8fe7-9bcbe4bcfd90' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-a5cd3a36-bc82-46a0-af66-e2ba93d0fb4c' class='xr-var-data-in' type='checkbox'><label for='data-a5cd3a36-bc82-46a0-af66-e2ba93d0fb4c' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>Logging Event :</span></dt><dd>PIES</dd></dl></div><div class='xr-var-data'><pre>array([&#x27;2023-03-03T23:00:11.000000000&#x27;, &#x27;2023-03-04T00:00:11.000000000&#x27;,
+       &#x27;2023-03-08T05:00:00.000000000&#x27;], dtype=&#x27;datetime64[ns]&#x27;)</pre></div></li></ul></div></li><li class='xr-section-item'><input id='section-2ab95610-bd8f-4721-9a7b-fb14b2dd6cc4' class='xr-section-summary-in' type='checkbox' /><label for='section-2ab95610-bd8f-4721-9a7b-fb14b2dd6cc4' class='xr-section-summary' title='Expand/collapse section'>Data variables: <span>(16)</span></label><div class='xr-section-inline-details xr-has-toggle-all'></div><input id='attrs-all-fe1dff35-5e82-4397-82f2-429dc11dd92c' class='xr-all-attrs-in' type='checkbox'><label for='attrs-all-fe1dff35-5e82-4397-82f2-429dc11dd92c' title='Show/Hide all attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-all-6d00f13d-16aa-4797-96ea-bdc3ad518591' class='xr-all-data-in' type='checkbox'><label for='data-all-6d00f13d-16aa-4797-96ea-bdc3ad518591' title='Show/Hide all data reprs'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span>HALFLIFE</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>251.4 230.3 229.1 ... 345.3 335.9</div><input id='attrs-3832e977-4b6d-4701-a317-a6a2ec9833ea' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-3832e977-4b6d-4701-a317-a6a2ec9833ea' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-5f7455c0-73e1-4e45-a34f-3282a88e69c1' class='xr-var-data-in' type='checkbox'><label for='data-5f7455c0-73e1-4e45-a34f-3282a88e69c1' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>Logging Event</span></dt><dd>PIES</dd></dl></div><div class='xr-var-data'><pre>array([251.39337, 230.27922, 229.05432, 248.44684, 234.31633, 223.24167,
+       265.86505, 225.23824, 241.59631, 269.30753, 246.37376, 217.66837,
+       201.66423, 242.16425, 241.72632, 200.69757, 220.8017 , 227.6382 ,
+       201.65556, 207.28368, 211.43442, 190.46619, 213.33742, 211.62201,
+       197.87833, 282.35852, 340.50632, 297.9106 ,       nan, 286.41885,
+       304.20697, 253.5122 , 274.21133, 330.5854 , 301.5062 , 301.9266 ,
+       364.73248, 295.71115, 279.38947, 289.75317, 275.951  , 322.69086,
+       344.62943, 423.42874, 343.5263 , 585.1111 , 563.58124, 631.6579 ,
+       764.4682 , 300.8514 , 338.49588, 349.19354, 310.83228, 277.50452,
+       309.44293, 333.3152 , 325.51666, 312.68167, 316.3071 , 363.61905,
+       393.8044 , 296.82358, 419.58353, 299.7992 , 389.6566 , 309.14133,
+       292.95822, 356.35468, 310.84232, 387.91125, 334.09326, 305.6543 ,
+       366.67804, 344.1589 , 316.1633 , 340.2852 , 360.43393, 410.54865,
+       354.9099 , 374.13107, 363.07483, 304.57217, 346.44482, 325.46753,
+       318.55197, 480.2876 , 368.67484, 367.19043, 355.31134, 348.7923 ,
+       385.09866, 415.4711 , 309.2839 , 542.4069 , 317.23337, 348.1767 ,
+       285.0195 , 316.94257, 291.65097, 329.4741 , 368.7936 , 345.25894,
+       335.86673], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>LOG_TIME</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>datetime64[ns]</div><div class='xr-var-preview xr-preview'>2023-03-03T23:00:11 ... 2023-03-...</div><input id='attrs-0c4b44f9-a923-4317-9bc9-48a1427a8e34' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-0c4b44f9-a923-4317-9bc9-48a1427a8e34' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-0e2d8a49-f22a-4ae6-82b0-3b8a62cb8f63' class='xr-var-data-in' type='checkbox'><label for='data-0e2d8a49-f22a-4ae6-82b0-3b8a62cb8f63' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>Logging Event</span></dt><dd>PIES</dd></dl></div><div class='xr-var-data'><pre>array([&#x27;2023-03-03T23:00:11.000000000&#x27;, &#x27;2023-03-04T00:00:11.000000000&#x27;,
        &#x27;2023-03-04T01:00:11.000000000&#x27;, &#x27;2023-03-04T02:00:11.000000000&#x27;,
        &#x27;2023-03-04T03:00:11.000000000&#x27;, &#x27;2023-03-04T04:00:11.000000000&#x27;,
        &#x27;2023-03-04T05:00:11.000000000&#x27;, &#x27;2023-03-04T06:00:11.000000000&#x27;,
@@ -1087,98 +1281,7 @@ Attributes:
        &#x27;2023-03-07T23:00:11.000000000&#x27;, &#x27;2023-03-08T00:00:11.000000000&#x27;,
        &#x27;2023-03-08T01:00:11.000000000&#x27;, &#x27;2023-03-08T02:00:11.000000000&#x27;,
        &#x27;2023-03-08T03:00:11.000000000&#x27;, &#x27;2023-03-08T04:00:11.000000000&#x27;,
-       &#x27;2023-03-08T05:00:11.000000000&#x27;], dtype=&#x27;datetime64[ns]&#x27;)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>RETRIEVAL_TIME</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>datetime64[ns]</div><div class='xr-var-preview xr-preview'>2025-02-18T15:14:42 ... 2025-02-...</div><input id='attrs-20962307-9368-43d2-be2c-f4e28cfb80e6' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-20962307-9368-43d2-be2c-f4e28cfb80e6' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-7e7b6c96-e956-4f20-a8b2-841e75fa26de' class='xr-var-data-in' type='checkbox'><label for='data-7e7b6c96-e956-4f20-a8b2-841e75fa26de' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>standard_name :</span></dt><dd>time</dd><dt><span>long_name :</span></dt><dd>time of retrieval</dd><dt><span>Logging Event :</span></dt><dd>TMP</dd></dl></div><div class='xr-var-data'><pre>array([&#x27;2025-02-18T15:14:42.000000000&#x27;, &#x27;2025-02-18T15:14:43.000000000&#x27;,
-       &#x27;2025-02-18T15:14:43.000000000&#x27;, &#x27;2025-02-18T15:14:43.000000000&#x27;,
-       &#x27;2025-02-18T15:14:43.000000000&#x27;, &#x27;2025-02-18T15:14:43.000000000&#x27;,
-       &#x27;2025-02-18T15:14:43.000000000&#x27;, &#x27;2025-02-18T15:14:43.000000000&#x27;,
-       &#x27;2025-02-18T15:14:46.000000000&#x27;, &#x27;2025-02-18T15:14:46.000000000&#x27;,
-       &#x27;2025-02-18T15:14:46.000000000&#x27;, &#x27;2025-02-18T15:14:46.000000000&#x27;,
-       &#x27;2025-02-18T15:14:46.000000000&#x27;, &#x27;2025-02-18T15:14:47.000000000&#x27;,
-       &#x27;2025-02-18T15:14:47.000000000&#x27;, &#x27;2025-02-18T15:14:47.000000000&#x27;,
-       &#x27;2025-02-18T15:14:47.000000000&#x27;, &#x27;2025-02-18T15:14:48.000000000&#x27;,
-       &#x27;2025-02-18T15:14:48.000000000&#x27;, &#x27;2025-02-18T15:14:48.000000000&#x27;,
-       &#x27;2025-02-18T15:14:48.000000000&#x27;, &#x27;2025-02-18T15:14:48.000000000&#x27;,
-       &#x27;2025-02-18T15:14:48.000000000&#x27;, &#x27;2025-02-18T15:14:48.000000000&#x27;,
-       &#x27;2025-02-18T15:14:48.000000000&#x27;, &#x27;2025-02-18T15:14:48.000000000&#x27;,
-       &#x27;2025-02-18T15:14:49.000000000&#x27;,                           &#x27;NaT&#x27;,
-       &#x27;2025-02-18T14:19:19.000000000&#x27;, &#x27;2025-02-18T14:19:19.000000000&#x27;,
-       &#x27;2025-02-18T14:19:19.000000000&#x27;, &#x27;2025-02-18T14:19:19.000000000&#x27;,
-       &#x27;2025-02-18T14:19:20.000000000&#x27;, &#x27;2025-02-18T14:19:20.000000000&#x27;,
-       &#x27;2025-02-18T14:19:20.000000000&#x27;, &#x27;2025-02-18T14:19:20.000000000&#x27;,
-       &#x27;2025-02-18T14:19:20.000000000&#x27;, &#x27;2025-02-18T14:19:20.000000000&#x27;,
-       &#x27;2025-02-18T14:19:20.000000000&#x27;, &#x27;2025-02-18T14:19:20.000000000&#x27;,
-...
-       &#x27;2025-02-18T14:19:24.000000000&#x27;, &#x27;2025-02-18T14:19:24.000000000&#x27;,
-       &#x27;2025-02-18T14:19:24.000000000&#x27;, &#x27;2025-02-18T14:19:24.000000000&#x27;,
-       &#x27;2025-02-18T14:19:24.000000000&#x27;, &#x27;2025-02-18T14:19:24.000000000&#x27;,
-       &#x27;2025-02-18T14:19:24.000000000&#x27;, &#x27;2025-02-18T14:19:25.000000000&#x27;,
-       &#x27;2025-02-18T14:19:25.000000000&#x27;, &#x27;2025-02-18T14:19:25.000000000&#x27;,
-       &#x27;2025-02-18T14:19:26.000000000&#x27;, &#x27;2025-02-18T14:19:26.000000000&#x27;,
-       &#x27;2025-02-18T14:19:26.000000000&#x27;, &#x27;2025-02-18T14:19:26.000000000&#x27;,
-       &#x27;2025-02-18T14:19:26.000000000&#x27;, &#x27;2025-02-18T14:19:26.000000000&#x27;,
-       &#x27;2025-02-18T14:19:26.000000000&#x27;, &#x27;2025-02-18T14:19:27.000000000&#x27;,
-       &#x27;2025-02-18T14:19:27.000000000&#x27;, &#x27;2025-02-18T14:19:27.000000000&#x27;,
-       &#x27;2025-02-18T14:19:27.000000000&#x27;, &#x27;2025-02-18T14:19:27.000000000&#x27;,
-       &#x27;2025-02-18T14:19:32.000000000&#x27;, &#x27;2025-02-18T14:19:32.000000000&#x27;,
-       &#x27;2025-02-18T14:19:32.000000000&#x27;, &#x27;2025-02-18T14:19:32.000000000&#x27;,
-       &#x27;2025-02-18T14:19:32.000000000&#x27;, &#x27;2025-02-18T14:19:32.000000000&#x27;,
-       &#x27;2025-02-18T14:19:32.000000000&#x27;, &#x27;2025-02-18T14:19:32.000000000&#x27;,
-       &#x27;2025-02-18T14:19:33.000000000&#x27;, &#x27;2025-02-18T14:19:33.000000000&#x27;,
-       &#x27;2025-02-18T14:19:33.000000000&#x27;, &#x27;2025-02-18T14:19:33.000000000&#x27;,
-       &#x27;2025-02-18T14:19:33.000000000&#x27;, &#x27;2025-02-18T14:19:33.000000000&#x27;,
-       &#x27;2025-02-18T14:19:33.000000000&#x27;, &#x27;2025-02-18T14:19:33.000000000&#x27;,
-       &#x27;2025-02-18T14:19:33.000000000&#x27;], dtype=&#x27;datetime64[ns]&#x27;)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>TIME_OF_FLIGHT_RMLE</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>5.11 5.11 5.11 ... 5.148 5.146</div><input id='attrs-906f9661-6af0-4673-95c4-b2cf17f587ea' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-906f9661-6af0-4673-95c4-b2cf17f587ea' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-5d1f9ea0-88db-4ba7-9a4c-935688283d83' class='xr-var-data-in' type='checkbox'><label for='data-5d1f9ea0-88db-4ba7-9a4c-935688283d83' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>units :</span></dt><dd>seconds</dd><dt><span>Logging Event :</span></dt><dd>PIES</dd></dl></div><div class='xr-var-data'><pre>array([5.110247, 5.109858, 5.110258, 5.110012, 5.110123, 5.110325,
-       5.109411, 5.110261, 5.111422, 5.110181, 5.111349, 5.112188,
-       5.110297, 5.110992, 5.112417, 5.109969, 5.108989, 5.110755,
-       5.109984, 5.109122, 5.111227, 5.109663, 5.111249, 5.112476,
-       5.111055, 5.111772, 5.155913, 5.160521, 5.148868, 5.144632,
-       5.13858 , 5.147809, 5.13775 , 5.152843, 5.132422, 5.143715,
-       5.13986 , 5.161743, 5.144659, 5.130815, 5.133262, 5.133424,
-       5.13718 , 5.123191, 5.120764, 5.119447, 5.1192  , 5.119008,
-       5.117986, 5.126578, 5.146705, 5.152339, 5.11192 , 5.140642,
-       5.138413, 5.142701, 5.144412, 5.134315, 5.141353, 5.145822,
-       5.11119 , 5.139293, 5.147685, 5.14918 , 5.108171, 5.145741,
-       5.143932, 5.110996, 5.110052, 5.150368, 5.110949, 5.157961,
-       5.141894, 5.110121, 5.112396, 5.11008 , 5.160424, 5.142199,
-       5.110136, 5.109221, 5.108356, 5.138449, 5.138167, 5.137346,
-       5.113582, 5.156992, 5.144918, 5.154339, 5.139468, 5.151501,
-       5.111321, 5.166002, 5.110594, 5.158479, 5.166721, 5.111527,
-       5.15003 , 5.145074, 5.190253, 5.14652 , 5.148196, 5.148328,
-       5.145778])</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>TIME_OF_FLIGHT_XCORR</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>5.11 5.11 5.109 ... 5.109 5.109</div><input id='attrs-fe221280-5508-478d-9b55-59be10fc4253' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-fe221280-5508-478d-9b55-59be10fc4253' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-2332f5c9-2fcc-40e1-a3b1-7ac8e4bb2bfe' class='xr-var-data-in' type='checkbox'><label for='data-2332f5c9-2fcc-40e1-a3b1-7ac8e4bb2bfe' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>units :</span></dt><dd>seconds</dd><dt><span>Logging Event :</span></dt><dd>PIES</dd></dl></div><div class='xr-var-data'><pre>array([5.109885, 5.109944, 5.108936, 5.108754, 5.108865, 5.108939,
-       5.109433, 5.108491, 5.109588, 5.109755, 5.111883, 5.110482,
-       5.109871, 5.110054, 5.110455, 5.109351, 5.108947, 5.108921,
-       5.109302, 5.108888, 5.109393, 5.109749, 5.109927, 5.11077 ,
-       5.111397, 5.110002, 5.108767, 5.109535, 5.101658, 5.108622,
-       5.108522, 5.109239, 5.109804, 5.109729, 5.109724, 5.110585,
-       5.11025 , 5.107045, 5.110313, 5.109653, 5.109668, 5.108934,
-       5.108466, 5.108557, 5.108754, 5.109293, 5.109558, 5.109686,
-       5.109944, 5.110216, 5.109991, 5.109481, 5.109382, 5.108344,
-       5.106499, 5.108035, 5.108146, 5.108545, 5.108799, 5.109236,
-       5.109292, 5.108851, 5.102267, 5.109522, 5.104161, 5.108195,
-       5.108178, 5.10545 , 5.107642, 5.10847 , 5.109435, 5.108639,
-       5.108572, 5.109311, 5.109026, 5.108886, 5.108606, 5.105357,
-       5.107534, 5.107835, 5.10761 , 5.109031, 5.107149, 5.110872,
-       5.110916, 5.110358, 5.110188, 5.109433, 5.10909 , 5.108515,
-       5.108463, 5.108104, 5.107672, 5.107557, 5.108567, 5.106045,
-       5.109284, 5.109896, 5.103683, 5.108526, 5.108858, 5.109438,
-       5.108744])</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>HALFLIFE</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>251.4 230.3 229.1 ... 345.3 335.9</div><input id='attrs-636edcba-cc85-4860-a7f4-26e9f35b6206' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-636edcba-cc85-4860-a7f4-26e9f35b6206' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-1a204b5e-a2f6-4a61-9aae-5f4ce7045abf' class='xr-var-data-in' type='checkbox'><label for='data-1a204b5e-a2f6-4a61-9aae-5f4ce7045abf' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>Logging Event :</span></dt><dd>PIES</dd></dl></div><div class='xr-var-data'><pre>array([251.39337, 230.27922, 229.05432, 248.44684, 234.31633, 223.24167,
-       265.86505, 225.23824, 241.59631, 269.30753, 246.37376, 217.66837,
-       201.66423, 242.16425, 241.72632, 200.69757, 220.8017 , 227.6382 ,
-       201.65556, 207.28368, 211.43442, 190.46619, 213.33742, 211.62201,
-       197.87833, 282.35852, 340.50632, 297.9106 ,       nan, 286.41885,
-       304.20697, 253.5122 , 274.21133, 330.5854 , 301.5062 , 301.9266 ,
-       364.73248, 295.71115, 279.38947, 289.75317, 275.951  , 322.69086,
-       344.62943, 423.42874, 343.5263 , 585.1111 , 563.58124, 631.6579 ,
-       764.4682 , 300.8514 , 338.49588, 349.19354, 310.83228, 277.50452,
-       309.44293, 333.3152 , 325.51666, 312.68167, 316.3071 , 363.61905,
-       393.8044 , 296.82358, 419.58353, 299.7992 , 389.6566 , 309.14133,
-       292.95822, 356.35468, 310.84232, 387.91125, 334.09326, 305.6543 ,
-       366.67804, 344.1589 , 316.1633 , 340.2852 , 360.43393, 410.54865,
-       354.9099 , 374.13107, 363.07483, 304.57217, 346.44482, 325.46753,
-       318.55197, 480.2876 , 368.67484, 367.19043, 355.31134, 348.7923 ,
-       385.09866, 415.4711 , 309.2839 , 542.4069 , 317.23337, 348.1767 ,
-       285.0195 , 316.94257, 291.65097, 329.4741 , 368.7936 , 345.25894,
-       335.86673], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>MAGNITUDE</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>6.903e+03 9.485e+03 ... 1.506e+03</div><input id='attrs-80aea3ee-f7d7-46fb-91a7-483aa69a4977' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-80aea3ee-f7d7-46fb-91a7-483aa69a4977' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-6e121051-85c0-434c-9b5f-defcd5098ec6' class='xr-var-data-in' type='checkbox'><label for='data-6e121051-85c0-434c-9b5f-defcd5098ec6' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>Logging Event :</span></dt><dd>PIES</dd></dl></div><div class='xr-var-data'><pre>array([ 6903.,  9485.,  5926.,  7720.,  7467.,  5859.,  8928.,  6605.,
+       &#x27;2023-03-08T05:00:11.000000000&#x27;], dtype=&#x27;datetime64[ns]&#x27;)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>MAGNITUDE</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>6.903e+03 9.485e+03 ... 1.506e+03</div><input id='attrs-e6015a21-bf90-4efd-a721-65d509f33a66' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-e6015a21-bf90-4efd-a721-65d509f33a66' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-093d97d3-2d02-42d2-a0ad-0d27c2a4b6f2' class='xr-var-data-in' type='checkbox'><label for='data-093d97d3-2d02-42d2-a0ad-0d27c2a4b6f2' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>Logging Event</span></dt><dd>PIES</dd></dl></div><div class='xr-var-data'><pre>array([ 6903.,  9485.,  5926.,  7720.,  7467.,  5859.,  8928.,  6605.,
         8302.,  7399.,  9180., 11413.,  8459.,  7785.,  8392.,  8810.,
        10151.,  8812.,  6849.,  8794.,  7831., 12961.,  8641.,  8516.,
        14634.,  1709.,  1985.,  2300.,    nan,  2726.,  2315.,  3157.,
@@ -1191,7 +1294,7 @@ Attributes:
         2137.,  2129.,  1345.,  2955.,  1550.,  1860.,  2438.,  1661.,
         1812.,  2269.,  1841.,  1826.,  1855.,  1861.,  1930.,  1124.,
         1831.,  2984.,  1537.,  1761.,  2249.,  1965.,  1506.],
-      dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>PEAK_POSITION</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>0.008512 0.008704 ... 0.007808</div><input id='attrs-41d7064c-c9ca-4740-a414-78cddd1cb021' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-41d7064c-c9ca-4740-a414-78cddd1cb021' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-88e4ac0e-5340-4db8-be5f-30e97aa22253' class='xr-var-data-in' type='checkbox'><label for='data-88e4ac0e-5340-4db8-be5f-30e97aa22253' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>Logging Event :</span></dt><dd>PIES</dd></dl></div><div class='xr-var-data'><pre>array([0.008512, 0.008704, 0.007872, 0.007872, 0.008128, 0.008256,
+      dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>PEAK_POSITION</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>0.008512 0.008704 ... 0.007808</div><input id='attrs-d9f433c8-3c3a-4ad7-b18a-28a33673276e' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-d9f433c8-3c3a-4ad7-b18a-28a33673276e' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-ae7aa778-9760-417a-8524-19b14ad02204' class='xr-var-data-in' type='checkbox'><label for='data-ae7aa778-9760-417a-8524-19b14ad02204' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>Logging Event</span></dt><dd>PIES</dd></dl></div><div class='xr-var-data'><pre>array([0.008512, 0.008704, 0.007872, 0.007872, 0.008128, 0.008256,
        0.008704, 0.007616, 0.008512, 0.008448, 0.010368, 0.008832,
        0.008192, 0.008448, 0.009024, 0.008128, 0.007936, 0.008064,
        0.008512, 0.008064, 0.008448, 0.00864 , 0.00864 , 0.009344,
@@ -1208,7 +1311,7 @@ Attributes:
        0.00928 , 0.008576, 0.008384, 0.007744, 0.007616, 0.007296,
        0.007488, 0.007296, 0.006912, 0.00672 , 0.007552, 0.0048  ,
        0.007808, 0.008256, 0.001984, 0.006912, 0.007424, 0.008256,
-       0.007808], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>PITCH</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>-1.875 -1.862 ... -1.853 -1.847</div><input id='attrs-27c4aae1-af73-4f56-8641-34287d254594' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-27c4aae1-af73-4f56-8641-34287d254594' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-283d5547-461d-418b-bc25-81e267a6fa16' class='xr-var-data-in' type='checkbox'><label for='data-283d5547-461d-418b-bc25-81e267a6fa16' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>units :</span></dt><dd>degrees</dd><dt><span>observation_type :</span></dt><dd>measured</dd><dt><span>convention :</span></dt><dd>forward positive</dd><dt><span>resolution :</span></dt><dd>0.0001</dd><dt><span>long_name :</span></dt><dd>Orientation (pitch) of measurement platform by inclinometer</dd><dt><span>uri :</span></dt><dd>https://vocab.nerc.ac.uk/collection/P02/current/PITCH/</dd><dt><span>Logging Event :</span></dt><dd>INC</dd></dl></div><div class='xr-var-data'><pre>array([-1.875 , -1.8625, -1.8875, -1.8719, -1.8688, -1.8625, -1.8563,
+       0.007808], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>PITCH</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>-1.875 -1.862 ... -1.853 -1.847</div><input id='attrs-6d9f90e6-7ee8-440a-aed0-a6caba95192a' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-6d9f90e6-7ee8-440a-aed0-a6caba95192a' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-eb9cb4ae-b391-4f99-800e-fd65b4f9c4d8' class='xr-var-data-in' type='checkbox'><label for='data-eb9cb4ae-b391-4f99-800e-fd65b4f9c4d8' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>units</span></dt><dd>degrees</dd><dt><span>observation_type</span></dt><dd>measured</dd><dt><span>convention</span></dt><dd>forward positive</dd><dt><span>resolution</span></dt><dd>0.0001</dd><dt><span>long_name</span></dt><dd>Orientation (pitch) of measurement platform by inclinometer</dd><dt><span>uri</span></dt><dd>https://vocab.nerc.ac.uk/collection/P02/current/PITCH/</dd><dt><span>Logging Event</span></dt><dd>INC</dd></dl></div><div class='xr-var-data'><pre>array([-1.875 , -1.8625, -1.8875, -1.8719, -1.8688, -1.8625, -1.8563,
        -1.8594, -1.85  , -1.8469, -1.8563, -1.8594, -1.8531, -1.8469,
        -1.85  , -1.85  , -1.8469, -1.85  , -1.85  , -1.8563, -1.8406,
        -1.8438, -1.85  , -1.8469, -1.85  , -1.8469, -1.8563, -1.8469,
@@ -1222,7 +1325,7 @@ Attributes:
        -1.8469, -1.8563, -1.8531, -1.8406, -1.85  , -1.8625, -1.85  ,
        -1.8531, -1.85  , -1.8438, -1.8406, -1.8531, -1.8531, -1.8531,
        -1.8375, -1.8438, -1.8594, -1.8594, -1.8531, -1.85  , -1.8531,
-       -1.8563, -1.8469, -1.85  , -1.8531, -1.8469], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>PRESSURE_DQZ</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>3.919e+03 3.919e+03 ... 3.919e+03</div><input id='attrs-93a9e534-600f-424f-a477-472a11ea7369' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-93a9e534-600f-424f-a477-472a11ea7369' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-e351860e-120c-4cee-b09d-cdb57aa4de74' class='xr-var-data-in' type='checkbox'><label for='data-e351860e-120c-4cee-b09d-cdb57aa4de74' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>units :</span></dt><dd>dbar</dd><dt><span>resolution :</span></dt><dd>0.0001</dd><dt><span>long_name :</span></dt><dd>Pressure (spatial coordinate) exerted by the water body by pressure sensor</dd><dt><span>observation_type :</span></dt><dd>measured</dd><dt><span>reference_datum :</span></dt><dd>sea-surface</dd><dt><span>standard_name :</span></dt><dd>pressure</dd><dt><span>Logging Event :</span></dt><dd>DQZ</dd><dt><span>comment :</span></dt><dd>Interpolated pressure from DQZ, identical to pressure in PIES logging events</dd></dl></div><div class='xr-var-data'><pre>array([3919.2722, 3919.1716, 3919.037 , 3918.8992, 3918.789 , 3918.7485,
+       -1.8563, -1.8469, -1.85  , -1.8531, -1.8469], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>PRESSURE_DQZ</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>3.919e+03 3.919e+03 ... 3.919e+03</div><input id='attrs-aa9085f8-34d0-4c9a-916a-005f9b4b330d' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-aa9085f8-34d0-4c9a-916a-005f9b4b330d' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-4612a481-48b0-4f40-b8f3-15ecc0cf20b9' class='xr-var-data-in' type='checkbox'><label for='data-4612a481-48b0-4f40-b8f3-15ecc0cf20b9' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>units</span></dt><dd>dbar</dd><dt><span>resolution</span></dt><dd>0.0001</dd><dt><span>long_name</span></dt><dd>Pressure (spatial coordinate) exerted by the water body by pressure sensor</dd><dt><span>observation_type</span></dt><dd>measured</dd><dt><span>reference_datum</span></dt><dd>sea-surface</dd><dt><span>standard_name</span></dt><dd>pressure</dd><dt><span>Logging Event</span></dt><dd>DQZ</dd><dt><span>comment</span></dt><dd>Interpolated pressure from DQZ, identical to pressure in PIES logging events</dd></dl></div><div class='xr-var-data'><pre>array([3919.2722, 3919.1716, 3919.037 , 3918.8992, 3918.789 , 3918.7485,
        3918.7837, 3918.8938, 3919.0469, 3919.222 , 3919.3796, 3919.4824,
        3919.5044, 3919.449 , 3919.3164, 3919.1582, 3918.9968, 3918.8801,
        3918.8298, 3918.8552, 3918.947 , 3919.072 , 3919.207 , 3919.3123,
@@ -1239,7 +1342,7 @@ Attributes:
        3919.472 , 3919.5828, 3919.5994, 3919.5122, 3919.3484, 3919.1555,
        3918.9705, 3918.843 , 3918.8064, 3918.865 , 3919.0005, 3919.175 ,
        3919.3503, 3919.4746, 3919.52  , 3919.4556, 3919.3184, 3919.1274,
-       3918.9402], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>PRESSURE_KLR</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>3.919e+03 3.919e+03 ... 3.918e+03</div><input id='attrs-69a22cdc-0205-4ad9-a2ed-72b546d49779' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-69a22cdc-0205-4ad9-a2ed-72b546d49779' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-7bcad4a1-adb9-40e3-a7ef-5e0e01ae6caa' class='xr-var-data-in' type='checkbox'><label for='data-7bcad4a1-adb9-40e3-a7ef-5e0e01ae6caa' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>units :</span></dt><dd>dbar</dd><dt><span>resolution :</span></dt><dd>0.0001</dd><dt><span>long_name :</span></dt><dd>Pressure (spatial coordinate) exerted by the water body by pressure sensor</dd><dt><span>observation_type :</span></dt><dd>measured</dd><dt><span>reference_datum :</span></dt><dd>sea-surface</dd><dt><span>standard_name :</span></dt><dd>pressure</dd><dt><span>Logging Event :</span></dt><dd>KLR</dd></dl></div><div class='xr-var-data'><pre>array([3918.6445, 3918.615 , 3918.4082, 3918.242 , 3918.1172, 3918.0564,
+       3918.9402], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>PRESSURE_KLR</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>3.919e+03 3.919e+03 ... 3.918e+03</div><input id='attrs-c35984cb-c204-4123-ab00-5dba377999de' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-c35984cb-c204-4123-ab00-5dba377999de' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-b8301818-6561-49cb-9836-6de27509ccf5' class='xr-var-data-in' type='checkbox'><label for='data-b8301818-6561-49cb-9836-6de27509ccf5' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>units</span></dt><dd>dbar</dd><dt><span>resolution</span></dt><dd>0.0001</dd><dt><span>long_name</span></dt><dd>Pressure (spatial coordinate) exerted by the water body by pressure sensor</dd><dt><span>observation_type</span></dt><dd>measured</dd><dt><span>reference_datum</span></dt><dd>sea-surface</dd><dt><span>standard_name</span></dt><dd>pressure</dd><dt><span>Logging Event</span></dt><dd>KLR</dd></dl></div><div class='xr-var-data'><pre>array([3918.6445, 3918.615 , 3918.4082, 3918.242 , 3918.1172, 3918.0564,
        3918.082 , 3918.193 , 3918.345 , 3918.5037, 3918.6523, 3918.7363,
        3918.7563, 3918.696 , 3918.576 , 3918.403 , 3918.218 , 3918.106 ,
        3918.054 , 3918.068 , 3918.154 , 3918.274 , 3918.3992, 3918.4863,
@@ -1256,7 +1359,7 @@ Attributes:
        3918.4778, 3918.5837, 3918.5994, 3918.5085, 3918.3352, 3918.153 ,
        3917.9536, 3917.8325, 3917.7927, 3917.8542, 3917.9817, 3918.1606,
        3918.3286, 3918.4426, 3918.4856, 3918.4197, 3918.287 , 3918.0867,
-       3917.8962], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>PRETRIGGER_NOISE</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>82.88 82.62 86.51 ... 64.36 65.5</div><input id='attrs-912afd24-e154-4aeb-8e52-da7af8edc0ee' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-912afd24-e154-4aeb-8e52-da7af8edc0ee' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-fa17f2b0-518d-4b0d-8590-b8a1f27e494f' class='xr-var-data-in' type='checkbox'><label for='data-fa17f2b0-518d-4b0d-8590-b8a1f27e494f' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>Logging Event :</span></dt><dd>PIES</dd></dl></div><div class='xr-var-data'><pre>array([ 82.88018 ,  82.621605,  86.50508 ,  94.26092 ,  83.696724,
+       3917.8962], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>PRETRIGGER_NOISE</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>82.88 82.62 86.51 ... 64.36 65.5</div><input id='attrs-ea0c106a-8d6a-4af5-b82f-7358151f4bdd' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-ea0c106a-8d6a-4af5-b82f-7358151f4bdd' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-4c273b4f-9577-4e47-a0fd-4582723b9dfc' class='xr-var-data-in' type='checkbox'><label for='data-4c273b4f-9577-4e47-a0fd-4582723b9dfc' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>Logging Event</span></dt><dd>PIES</dd></dl></div><div class='xr-var-data'><pre>array([ 82.88018 ,  82.621605,  86.50508 ,  94.26092 ,  83.696724,
         77.835236,  89.09337 ,  95.13427 , 105.12323 ,  92.6603  ,
        100.88058 ,  92.77622 ,  87.56836 ,  92.46656 ,  84.74118 ,
         90.01213 ,  86.11518 ,  79.99684 ,  82.304085,  93.171036,
@@ -1276,7 +1379,7 @@ Attributes:
         55.929558,  67.21253 ,  61.824776,  67.618546,  62.65341 ,
         42.359272,  59.612343,  41.825146,  62.51128 ,  54.832718,
         41.704918,  68.94338 ,  69.66822 ,  55.290012,  66.84985 ,
-        61.284344,  64.36308 ,  65.495255], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>RDIFF</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>178.6 183.0 169.2 ... 86.83 89.4</div><input id='attrs-548a23bb-3b70-45bc-b1b4-fb404c77220c' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-548a23bb-3b70-45bc-b1b4-fb404c77220c' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-77ce2185-f736-432e-b453-b4f011ae7562' class='xr-var-data-in' type='checkbox'><label for='data-77ce2185-f736-432e-b453-b4f011ae7562' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>Logging Event :</span></dt><dd>PIES</dd></dl></div><div class='xr-var-data'><pre>array([ 178.59473 ,  182.98535 ,  169.1748  ,  150.05371 ,  173.15137 ,
+        61.284344,  64.36308 ,  65.495255], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>RDIFF</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>178.6 183.0 169.2 ... 86.83 89.4</div><input id='attrs-fd5e1cd8-a7c0-42a5-a7b3-dd44cfa60496' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-fd5e1cd8-a7c0-42a5-a7b3-dd44cfa60496' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-6e96b296-6bb2-4ad9-b537-11ea8f7b8c13' class='xr-var-data-in' type='checkbox'><label for='data-6e96b296-6bb2-4ad9-b537-11ea8f7b8c13' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>Logging Event</span></dt><dd>PIES</dd></dl></div><div class='xr-var-data'><pre>array([ 178.59473 ,  182.98535 ,  169.1748  ,  150.05371 ,  173.15137 ,
         220.28906 ,  140.60547 ,  167.81445 ,  135.52148 ,  143.47852 ,
         131.85938 ,  177.20508 ,  180.58496 ,  173.81543 ,  201.67773 ,
         172.16406 ,  173.69336 ,  200.98828 ,  208.23438 ,  160.7793  ,
@@ -1296,7 +1399,47 @@ Attributes:
          99.34082 ,   76.24805 ,   63.52539 ,   70.62891 ,   70.69531 ,
          70.83008 ,   70.143555,   72.47949 ,   75.75781 ,   90.87109 ,
          69.00879 ,  115.49902 ,  125.97949 ,  187.64844 ,   84.58789 ,
-         66.583984,   86.8291  ,   89.39844 ], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>ROLL</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>-0.1813 -0.1906 ... -0.1969 -0.1844</div><input id='attrs-9124873e-0de7-4edd-a44c-fe045a0e6680' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-9124873e-0de7-4edd-a44c-fe045a0e6680' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-ca389c5e-5d24-408b-aa72-90e28d710816' class='xr-var-data-in' type='checkbox'><label for='data-ca389c5e-5d24-408b-aa72-90e28d710816' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>units :</span></dt><dd>degrees</dd><dt><span>observation_type :</span></dt><dd>measured</dd><dt><span>convention :</span></dt><dd>port positive</dd><dt><span>resolution :</span></dt><dd>0.0001</dd><dt><span>long_name :</span></dt><dd>Orientation (roll angle) of measurement platform by inclinometer</dd><dt><span>uri :</span></dt><dd>https://vocab.nerc.ac.uk/collection/P02/current/ROLL/</dd><dt><span>Logging Event :</span></dt><dd>INC</dd></dl></div><div class='xr-var-data'><pre>array([-0.1813, -0.1906, -0.1781, -0.1781, -0.1906, -0.1687, -0.1719,
+         66.583984,   86.8291  ,   89.39844 ], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>RETRIEVAL_TIME</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>datetime64[ns]</div><div class='xr-var-preview xr-preview'>2025-02-18T15:14:42 ... 2025-02-...</div><input id='attrs-8e9338dd-fafa-4416-8299-dcfc39481291' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-8e9338dd-fafa-4416-8299-dcfc39481291' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-fc113a81-9c4e-4b97-87f5-9a9d9c9c4ad7' class='xr-var-data-in' type='checkbox'><label for='data-fc113a81-9c4e-4b97-87f5-9a9d9c9c4ad7' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>standard_name</span></dt><dd>time</dd><dt><span>long_name</span></dt><dd>time of retrieval</dd><dt><span>Logging Event</span></dt><dd>DQZ</dd></dl></div><div class='xr-var-data'><pre>array([&#x27;2025-02-18T15:14:42.000000000&#x27;, &#x27;2025-02-18T15:14:43.000000000&#x27;,
+       &#x27;2025-02-18T15:14:43.000000000&#x27;, &#x27;2025-02-18T15:14:43.000000000&#x27;,
+       &#x27;2025-02-18T15:14:43.000000000&#x27;, &#x27;2025-02-18T15:14:43.000000000&#x27;,
+       &#x27;2025-02-18T15:14:43.000000000&#x27;, &#x27;2025-02-18T15:14:43.000000000&#x27;,
+       &#x27;2025-02-18T15:14:46.000000000&#x27;, &#x27;2025-02-18T15:14:46.000000000&#x27;,
+       &#x27;2025-02-18T15:14:46.000000000&#x27;, &#x27;2025-02-18T15:14:46.000000000&#x27;,
+       &#x27;2025-02-18T15:14:47.000000000&#x27;, &#x27;2025-02-18T15:14:47.000000000&#x27;,
+       &#x27;2025-02-18T15:14:47.000000000&#x27;, &#x27;2025-02-18T15:14:47.000000000&#x27;,
+       &#x27;2025-02-18T15:14:47.000000000&#x27;, &#x27;2025-02-18T15:14:48.000000000&#x27;,
+       &#x27;2025-02-18T15:14:48.000000000&#x27;, &#x27;2025-02-18T15:14:48.000000000&#x27;,
+       &#x27;2025-02-18T15:14:48.000000000&#x27;, &#x27;2025-02-18T15:14:48.000000000&#x27;,
+       &#x27;2025-02-18T15:14:48.000000000&#x27;, &#x27;2025-02-18T15:14:48.000000000&#x27;,
+       &#x27;2025-02-18T15:14:48.000000000&#x27;, &#x27;2025-02-18T15:14:49.000000000&#x27;,
+       &#x27;2025-02-18T15:14:49.000000000&#x27;, &#x27;2025-02-18T14:19:19.000000000&#x27;,
+       &#x27;2025-02-18T14:19:19.000000000&#x27;, &#x27;2025-02-18T14:19:19.000000000&#x27;,
+       &#x27;2025-02-18T14:19:19.000000000&#x27;, &#x27;2025-02-18T14:19:20.000000000&#x27;,
+       &#x27;2025-02-18T14:19:20.000000000&#x27;, &#x27;2025-02-18T14:19:20.000000000&#x27;,
+       &#x27;2025-02-18T14:19:20.000000000&#x27;, &#x27;2025-02-18T14:19:20.000000000&#x27;,
+       &#x27;2025-02-18T14:19:20.000000000&#x27;, &#x27;2025-02-18T14:19:20.000000000&#x27;,
+       &#x27;2025-02-18T14:19:20.000000000&#x27;, &#x27;2025-02-18T14:19:20.000000000&#x27;,
+...
+       &#x27;2025-02-18T14:19:24.000000000&#x27;, &#x27;2025-02-18T14:19:24.000000000&#x27;,
+       &#x27;2025-02-18T14:19:24.000000000&#x27;, &#x27;2025-02-18T14:19:24.000000000&#x27;,
+       &#x27;2025-02-18T14:19:24.000000000&#x27;, &#x27;2025-02-18T14:19:24.000000000&#x27;,
+       &#x27;2025-02-18T14:19:25.000000000&#x27;, &#x27;2025-02-18T14:19:25.000000000&#x27;,
+       &#x27;2025-02-18T14:19:25.000000000&#x27;, &#x27;2025-02-18T14:19:25.000000000&#x27;,
+       &#x27;2025-02-18T14:19:26.000000000&#x27;, &#x27;2025-02-18T14:19:26.000000000&#x27;,
+       &#x27;2025-02-18T14:19:26.000000000&#x27;, &#x27;2025-02-18T14:19:26.000000000&#x27;,
+       &#x27;2025-02-18T14:19:26.000000000&#x27;, &#x27;2025-02-18T14:19:26.000000000&#x27;,
+       &#x27;2025-02-18T14:19:26.000000000&#x27;, &#x27;2025-02-18T14:19:27.000000000&#x27;,
+       &#x27;2025-02-18T14:19:27.000000000&#x27;, &#x27;2025-02-18T14:19:27.000000000&#x27;,
+       &#x27;2025-02-18T14:19:27.000000000&#x27;, &#x27;2025-02-18T14:19:32.000000000&#x27;,
+       &#x27;2025-02-18T14:19:32.000000000&#x27;, &#x27;2025-02-18T14:19:32.000000000&#x27;,
+       &#x27;2025-02-18T14:19:32.000000000&#x27;, &#x27;2025-02-18T14:19:32.000000000&#x27;,
+       &#x27;2025-02-18T14:19:32.000000000&#x27;, &#x27;2025-02-18T14:19:32.000000000&#x27;,
+       &#x27;2025-02-18T14:19:32.000000000&#x27;, &#x27;2025-02-18T14:19:32.000000000&#x27;,
+       &#x27;2025-02-18T14:19:33.000000000&#x27;, &#x27;2025-02-18T14:19:33.000000000&#x27;,
+       &#x27;2025-02-18T14:19:33.000000000&#x27;, &#x27;2025-02-18T14:19:33.000000000&#x27;,
+       &#x27;2025-02-18T14:19:33.000000000&#x27;, &#x27;2025-02-18T14:19:33.000000000&#x27;,
+       &#x27;2025-02-18T14:19:33.000000000&#x27;, &#x27;2025-02-18T14:19:33.000000000&#x27;,
+       &#x27;2025-02-18T14:19:33.000000000&#x27;], dtype=&#x27;datetime64[ns]&#x27;)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>ROLL</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>-0.1813 -0.1906 ... -0.1969 -0.1844</div><input id='attrs-1f7a27d8-e786-4319-b244-6a9cfa9e39f8' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-1f7a27d8-e786-4319-b244-6a9cfa9e39f8' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-cdec9209-f95b-440e-b74f-d4af94a54d7c' class='xr-var-data-in' type='checkbox'><label for='data-cdec9209-f95b-440e-b74f-d4af94a54d7c' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>units</span></dt><dd>degrees</dd><dt><span>observation_type</span></dt><dd>measured</dd><dt><span>convention</span></dt><dd>port positive</dd><dt><span>resolution</span></dt><dd>0.0001</dd><dt><span>long_name</span></dt><dd>Orientation (roll angle) of measurement platform by inclinometer</dd><dt><span>uri</span></dt><dd>https://vocab.nerc.ac.uk/collection/P02/current/ROLL/</dd><dt><span>Logging Event</span></dt><dd>INC</dd></dl></div><div class='xr-var-data'><pre>array([-0.1813, -0.1906, -0.1781, -0.1781, -0.1906, -0.1687, -0.1719,
        -0.2   , -0.1937, -0.1906, -0.1969, -0.1938, -0.1813, -0.1938,
        -0.1875, -0.1875, -0.1906, -0.1969, -0.2   , -0.1875, -0.1875,
        -0.1906, -0.2156, -0.1875, -0.2   , -0.1906, -0.2   , -0.2   ,
@@ -1310,7 +1453,7 @@ Attributes:
        -0.1969, -0.1813, -0.1938, -0.1844, -0.1844, -0.1813, -0.1906,
        -0.2   , -0.1813, -0.1938, -0.1813, -0.1938, -0.1969, -0.1781,
        -0.1938, -0.2   , -0.1969, -0.1812, -0.1906, -0.1875, -0.1875,
-       -0.1844, -0.1969, -0.1906, -0.1969, -0.1844], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>TEMPERATURE</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>3.073 2.9 2.756 ... 2.372 2.378</div><input id='attrs-43943721-3807-46dc-9a76-9887b0bec5d2' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-43943721-3807-46dc-9a76-9887b0bec5d2' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-7c94cbaf-4476-432e-825f-ab599c87325d' class='xr-var-data-in' type='checkbox'><label for='data-7c94cbaf-4476-432e-825f-ab599c87325d' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>Logging Event :</span></dt><dd>TMP</dd></dl></div><div class='xr-var-data'><pre>array([3.0726, 2.8997, 2.7557, 2.6579, 2.54  , 2.4765, 2.4282, 2.3975,
+       -0.1844, -0.1969, -0.1906, -0.1969, -0.1844], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>TEMPERATURE</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>3.073 2.9 2.756 ... 2.372 2.378</div><input id='attrs-7e292be7-b792-4ddb-969c-f34f0e298fbb' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-7e292be7-b792-4ddb-969c-f34f0e298fbb' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-4a7103a6-3544-4c23-b6ee-524365a9206d' class='xr-var-data-in' type='checkbox'><label for='data-4a7103a6-3544-4c23-b6ee-524365a9206d' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>Logging Event</span></dt><dd>TMP</dd></dl></div><div class='xr-var-data'><pre>array([3.0726, 2.8997, 2.7557, 2.6579, 2.54  , 2.4765, 2.4282, 2.3975,
        2.3836, 2.372 , 2.3609, 2.3495, 2.3162, 2.2902, 2.2814, 2.2806,
        2.2897, 2.2951, 2.2868, 2.2847, 2.2847, 2.2884, 2.2878, 2.2897,
        2.2902, 2.2881, 2.2958,    nan, 2.293 , 2.293 , 2.2948, 2.2984,
@@ -1323,7 +1466,7 @@ Attributes:
        2.3503, 2.3493, 2.349 , 2.3493, 2.35  , 2.356 , 2.3591, 2.3645,
        2.3681, 2.3663, 2.3699, 2.3815, 2.3722, 2.3696, 2.3758, 2.3782,
        2.381 , 2.3833, 2.3818, 2.3764, 2.3862, 2.372 , 2.3782],
-      dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>TEMPERATURE_DQZ</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>5.63 4.87 4.27 ... 2.43 2.43 2.43</div><input id='attrs-ab6790fd-7528-4ea3-9eaf-75e27187d90d' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-ab6790fd-7528-4ea3-9eaf-75e27187d90d' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-92a3cbc7-44f9-42e8-bc62-e3929345d8a4' class='xr-var-data-in' type='checkbox'><label for='data-92a3cbc7-44f9-42e8-bc62-e3929345d8a4' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>units :</span></dt><dd>Celsius</dd><dt><span>observation_type :</span></dt><dd>measured</dd><dt><span>standard_name :</span></dt><dd>temperature</dd><dt><span>resolution :</span></dt><dd>0.001</dd><dt><span>valid_max :</span></dt><dd>42.0</dd><dt><span>valid_min :</span></dt><dd>-5.0</dd><dt><span>uri :</span></dt><dd>https://vocab.nerc.ac.uk/collection/OG1/current/TEMP/</dd><dt><span>Logging Event :</span></dt><dd>DQZ</dd></dl></div><div class='xr-var-data'><pre>array([5.63, 4.87, 4.27, 3.84, 3.5 , 3.23, 3.03, 2.88, 2.77, 2.68, 2.62,
+      dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>TEMPERATURE_DQZ</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>5.63 4.87 4.27 ... 2.43 2.43 2.43</div><input id='attrs-fbc80899-f3f6-483e-b499-662383020860' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-fbc80899-f3f6-483e-b499-662383020860' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-220c8019-457f-4ae9-96ea-9ed9f1a26d68' class='xr-var-data-in' type='checkbox'><label for='data-220c8019-457f-4ae9-96ea-9ed9f1a26d68' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>units</span></dt><dd>Celsius</dd><dt><span>observation_type</span></dt><dd>measured</dd><dt><span>standard_name</span></dt><dd>temperature</dd><dt><span>resolution</span></dt><dd>0.001</dd><dt><span>valid_max</span></dt><dd>42.0</dd><dt><span>valid_min</span></dt><dd>-5.0</dd><dt><span>uri</span></dt><dd>https://vocab.nerc.ac.uk/collection/OG1/current/TEMP/</dd><dt><span>Logging Event</span></dt><dd>DQZ</dd></dl></div><div class='xr-var-data'><pre>array([5.63, 4.87, 4.27, 3.84, 3.5 , 3.23, 3.03, 2.88, 2.77, 2.68, 2.62,
        2.57, 2.52, 2.47, 2.44, 2.41, 2.39, 2.39, 2.37, 2.37, 2.36, 2.35,
        2.35, 2.35, 2.35, 2.35, 2.39, 2.38,  nan, 2.36, 2.35, 2.35, 2.35,
        2.35, 2.36, 2.36, 2.36, 2.36, 2.36, 2.36, 2.36, 2.36, 2.36, 2.36,
@@ -1332,7 +1475,7 @@ Attributes:
        2.4 , 2.39, 2.39, 2.39, 2.39, 2.39, 2.39, 2.39, 2.43, 2.43, 2.42,
        2.41, 2.41, 2.4 , 2.4 , 2.4 , 2.4 , 2.4 , 2.4 , 2.4 , 2.41, 2.41,
        2.41, 2.42, 2.42, 2.42, 2.42, 2.42, 2.42, 2.43, 2.43, 2.43, 2.43,
-       2.43, 2.43, 2.43, 2.43], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>TEMPERATURE_KLR</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>7.012 5.885 4.936 ... 2.215 2.214</div><input id='attrs-71a87c1e-7dbb-4856-8b55-2d5ff75c21ba' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-71a87c1e-7dbb-4856-8b55-2d5ff75c21ba' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-46b373ce-ce8a-415c-bd17-b9872b3b6095' class='xr-var-data-in' type='checkbox'><label for='data-46b373ce-ce8a-415c-bd17-b9872b3b6095' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>units :</span></dt><dd>Celsius</dd><dt><span>observation_type :</span></dt><dd>measured</dd><dt><span>standard_name :</span></dt><dd>temperature</dd><dt><span>resolution :</span></dt><dd>0.001</dd><dt><span>valid_max :</span></dt><dd>42.0</dd><dt><span>valid_min :</span></dt><dd>-5.0</dd><dt><span>uri :</span></dt><dd>https://vocab.nerc.ac.uk/collection/OG1/current/TEMP/</dd><dt><span>Logging Event :</span></dt><dd>KLR</dd></dl></div><div class='xr-var-data'><pre>array([7.012, 5.885, 4.936, 4.279, 3.786, 3.407, 3.123, 2.903, 2.741,
+       2.43, 2.43, 2.43, 2.43], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>TEMPERATURE_KLR</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float32</div><div class='xr-var-preview xr-preview'>7.012 5.885 4.936 ... 2.215 2.214</div><input id='attrs-7a65fdf9-12bb-417a-b639-8219fedb44fb' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-7a65fdf9-12bb-417a-b639-8219fedb44fb' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-f7d03205-e48d-489b-a954-dfa6c23a9073' class='xr-var-data-in' type='checkbox'><label for='data-f7d03205-e48d-489b-a954-dfa6c23a9073' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>units</span></dt><dd>Celsius</dd><dt><span>observation_type</span></dt><dd>measured</dd><dt><span>standard_name</span></dt><dd>temperature</dd><dt><span>resolution</span></dt><dd>0.001</dd><dt><span>valid_max</span></dt><dd>42.0</dd><dt><span>valid_min</span></dt><dd>-5.0</dd><dt><span>uri</span></dt><dd>https://vocab.nerc.ac.uk/collection/OG1/current/TEMP/</dd><dt><span>Logging Event</span></dt><dd>KLR</dd></dl></div><div class='xr-var-data'><pre>array([7.012, 5.885, 4.936, 4.279, 3.786, 3.407, 3.123, 2.903, 2.741,
        2.613, 2.517, 2.441, 2.381, 2.32 , 2.272, 2.235, 2.208, 2.192,
        2.177, 2.166, 2.156, 2.149, 2.145, 2.141, 2.138, 2.134, 2.251,
        2.184,   nan, 2.155, 2.145, 2.142, 2.141, 2.14 , 2.143, 2.145,
@@ -1343,7 +1486,41 @@ Attributes:
        2.177, 2.177, 2.286, 2.225, 2.207, 2.198, 2.192, 2.19 , 2.188,
        2.187, 2.185, 2.185, 2.184, 2.186, 2.188, 2.192, 2.196, 2.199,
        2.199, 2.204, 2.206, 2.204, 2.205, 2.208, 2.211, 2.213, 2.214,
-       2.214, 2.215, 2.215, 2.214], dtype=float32)</pre></div></li></ul></div></li><li class='xr-section-item'><input id='section-c47c0758-f36d-425b-9660-2c5e4960a4df' class='xr-section-summary-in' type='checkbox' /><label for='section-c47c0758-f36d-425b-9660-2c5e4960a4df' class='xr-section-summary' title='Expand/collapse section'>Attributes: <span>(12)</span></label><div class='xr-section-inline-details'></div><div class='xr-section-details'><dl class='xr-attrs'><dt><span>Calculation_Version_PIES :</span></dt><dd>3</dd><dt><span>Index_DQZ :</span></dt><dd>3</dd><dt><span>Index_INC :</span></dt><dd>1</dd><dt><span>Index_KLR :</span></dt><dd>5</dd><dt><span>Index_PIES :</span></dt><dd>3</dd><dt><span>Index_TMP :</span></dt><dd>4</dd><dt><span>Serial Number :</span></dt><dd>0</dd><dt><span>Serial_Number_DQZ :</span></dt><dd>155399</dd><dt><span>Serial_Number_INC :</span></dt><dd>0</dd><dt><span>Serial_Number_KLR :</span></dt><dd>1262636</dd><dt><span>Serial_Number_TMP :</span></dt><dd>0</dd><dt><span>UID :</span></dt><dd>007217</dd></dl></div></li></ul></div></div></div>
+       2.214, 2.215, 2.215, 2.214], dtype=float32)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>TIME_OF_FLIGHT_RMLE</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>5.11 5.11 5.11 ... 5.148 5.146</div><input id='attrs-352a33df-2dcf-4bc9-b3ff-bca2b49d0622' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-352a33df-2dcf-4bc9-b3ff-bca2b49d0622' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-f9a9ea36-ecae-4503-a292-9875d7036d59' class='xr-var-data-in' type='checkbox'><label for='data-f9a9ea36-ecae-4503-a292-9875d7036d59' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>units</span></dt><dd>seconds</dd><dt><span>Logging Event</span></dt><dd>PIES</dd></dl></div><div class='xr-var-data'><pre>array([5.110247, 5.109858, 5.110258, 5.110012, 5.110123, 5.110325,
+       5.109411, 5.110261, 5.111422, 5.110181, 5.111349, 5.112188,
+       5.110297, 5.110992, 5.112417, 5.109969, 5.108989, 5.110755,
+       5.109984, 5.109122, 5.111227, 5.109663, 5.111249, 5.112476,
+       5.111055, 5.111772, 5.155913, 5.160521, 5.148868, 5.144632,
+       5.13858 , 5.147809, 5.13775 , 5.152843, 5.132422, 5.143715,
+       5.13986 , 5.161743, 5.144659, 5.130815, 5.133262, 5.133424,
+       5.13718 , 5.123191, 5.120764, 5.119447, 5.1192  , 5.119008,
+       5.117986, 5.126578, 5.146705, 5.152339, 5.11192 , 5.140642,
+       5.138413, 5.142701, 5.144412, 5.134315, 5.141353, 5.145822,
+       5.11119 , 5.139293, 5.147685, 5.14918 , 5.108171, 5.145741,
+       5.143932, 5.110996, 5.110052, 5.150368, 5.110949, 5.157961,
+       5.141894, 5.110121, 5.112396, 5.11008 , 5.160424, 5.142199,
+       5.110136, 5.109221, 5.108356, 5.138449, 5.138167, 5.137346,
+       5.113582, 5.156992, 5.144918, 5.154339, 5.139468, 5.151501,
+       5.111321, 5.166002, 5.110594, 5.158479, 5.166721, 5.111527,
+       5.15003 , 5.145074, 5.190253, 5.14652 , 5.148196, 5.148328,
+       5.145778])</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>TIME_OF_FLIGHT_XCORR</span></div><div class='xr-var-dims'>(TIME)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>5.11 5.11 5.109 ... 5.109 5.109</div><input id='attrs-6776338a-cb50-454e-9def-4c19900a52b3' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-6776338a-cb50-454e-9def-4c19900a52b3' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-0179f76e-d782-498d-b6ee-627a3eb3a5ba' class='xr-var-data-in' type='checkbox'><label for='data-0179f76e-d782-498d-b6ee-627a3eb3a5ba' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>units</span></dt><dd>seconds</dd><dt><span>Logging Event</span></dt><dd>PIES</dd></dl></div><div class='xr-var-data'><pre>array([5.109885, 5.109944, 5.108936, 5.108754, 5.108865, 5.108939,
+       5.109433, 5.108491, 5.109588, 5.109755, 5.111883, 5.110482,
+       5.109871, 5.110054, 5.110455, 5.109351, 5.108947, 5.108921,
+       5.109302, 5.108888, 5.109393, 5.109749, 5.109927, 5.11077 ,
+       5.111397, 5.110002, 5.108767, 5.109535, 5.101658, 5.108622,
+       5.108522, 5.109239, 5.109804, 5.109729, 5.109724, 5.110585,
+       5.11025 , 5.107045, 5.110313, 5.109653, 5.109668, 5.108934,
+       5.108466, 5.108557, 5.108754, 5.109293, 5.109558, 5.109686,
+       5.109944, 5.110216, 5.109991, 5.109481, 5.109382, 5.108344,
+       5.106499, 5.108035, 5.108146, 5.108545, 5.108799, 5.109236,
+       5.109292, 5.108851, 5.102267, 5.109522, 5.104161, 5.108195,
+       5.108178, 5.10545 , 5.107642, 5.10847 , 5.109435, 5.108639,
+       5.108572, 5.109311, 5.109026, 5.108886, 5.108606, 5.105357,
+       5.107534, 5.107835, 5.10761 , 5.109031, 5.107149, 5.110872,
+       5.110916, 5.110358, 5.110188, 5.109433, 5.10909 , 5.108515,
+       5.108463, 5.108104, 5.107672, 5.107557, 5.108567, 5.106045,
+       5.109284, 5.109896, 5.103683, 5.108526, 5.108858, 5.109438,
+       5.108744])</pre></div></li></ul></div></li><li class='xr-section-item'><input id='section-84d09286-0284-4d7d-b41a-00b9f2292f93' class='xr-section-summary-in' type='checkbox' /><label for='section-84d09286-0284-4d7d-b41a-00b9f2292f93' class='xr-section-summary' title='Expand/collapse section'>Attributes: <span>(12)</span></label><div class='xr-section-inline-details'></div><div class='xr-section-details'><dl class='xr-attrs'><dt><span>Calculation_Version_PIES</span></dt><dd>3</dd><dt><span>Index_DQZ</span></dt><dd>3</dd><dt><span>Index_INC</span></dt><dd>1</dd><dt><span>Index_KLR</span></dt><dd>5</dd><dt><span>Index_PIES</span></dt><dd>3</dd><dt><span>Index_TMP</span></dt><dd>4</dd><dt><span>Serial Number</span></dt><dd>155399</dd><dt><span>Serial_Number_DQZ</span></dt><dd>155399</dd><dt><span>Serial_Number_INC</span></dt><dd>0</dd><dt><span>Serial_Number_KLR</span></dt><dd>1262636</dd><dt><span>Serial_Number_TMP</span></dt><dd>0</dd><dt><span>UID</span></dt><dd>007217</dd></dl></div></li></ul></div></div></div>
 </div>
 <section id="Save-the-data">
 <h3>Save the data<a class="headerlink" href="#Save-the-data" title="Link to this heading"></a></h3>
@@ -1352,10 +1529,10 @@ Attributes:
 </pre></div>
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Save the datasets</span>
-<span class="n">output_file</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">data_path</span><span class="p">,</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">STN</span><span class="si">}</span><span class="s2">_</span><span class="si">{</span><span class="n">deploy_date</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="p">,</span><span class="s1">&#39;&#39;</span><span class="p">)</span><span class="si">}</span><span class="s2">_use.nc&quot;</span><span class="p">)</span>
+<span class="n">output_file</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">data_path</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">STN</span><span class="si">}</span><span class="s2">_</span><span class="si">{</span><span class="n">deploy_date</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'-'</span><span class="p">,</span><span class="s1">''</span><span class="p">)</span><span class="si">}</span><span class="s2">_use.nc"</span><span class="p">)</span>
 <span class="n">writers</span><span class="o">.</span><span class="n">save_dataset</span><span class="p">(</span><span class="n">ds_pressure</span><span class="p">,</span> <span class="n">output_file</span><span class="p">,</span> <span class="n">overwrite</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 
-<span class="n">output_file</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">data_path</span><span class="p">,</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">STN</span><span class="si">}</span><span class="s2">_</span><span class="si">{</span><span class="n">deploy_date</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="p">,</span><span class="s1">&#39;&#39;</span><span class="p">)</span><span class="si">}</span><span class="s2">_AZA.nc&quot;</span><span class="p">)</span>
+<span class="n">output_file</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">data_path</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">STN</span><span class="si">}</span><span class="s2">_</span><span class="si">{</span><span class="n">deploy_date</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'-'</span><span class="p">,</span><span class="s1">''</span><span class="p">)</span><span class="si">}</span><span class="s2">_AZA.nc"</span><span class="p">)</span>
 <span class="n">writers</span><span class="o">.</span><span class="n">save_dataset</span><span class="p">(</span><span class="n">ds_AZA</span><span class="p">,</span> <span class="n">output_file</span><span class="p">,</span> <span class="n">overwrite</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 <br/></pre></div>
 </div>
@@ -1386,9 +1563,9 @@ True
 </pre></div>
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Example usage</span>
-<span class="n">plotters</span><span class="o">.</span><span class="n">plot_temperature_variables</span><span class="p">(</span><span class="n">ds_pressure</span><span class="p">,</span> <span class="p">[</span><span class="s1">&#39;TEMPERATURE&#39;</span><span class="p">,</span> <span class="s1">&#39;PRESSURE&#39;</span><span class="p">],</span><span class="s2">&quot;sample&quot;</span><span class="p">)</span>
+<span class="n">plotters</span><span class="o">.</span><span class="n">plot_temperature_variables</span><span class="p">(</span><span class="n">ds_pressure</span><span class="p">,</span> <span class="p">[</span><span class="s1">'TEMPERATURE'</span><span class="p">,</span> <span class="s1">'PRESSURE'</span><span class="p">],</span><span class="s2">"sample"</span><span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;From the analysis, we determine that PRESSURE_DQZ and PRESSURE_PIES are identical.&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"From the analysis, we determine that PRESSURE_DQZ and PRESSURE_PIES are identical."</span><span class="p">)</span>
 <br/></pre></div>
 </div>
 </div>
@@ -1419,8 +1596,8 @@ From the analysis, we determine that PRESSURE_DQZ and PRESSURE_PIES are identica
 </pre></div>
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Call the function to plot all variables against RECORD_TIME</span>
-<span class="c1">#fig, axs = plotters.plot_all_variables_against_time(ds_pressure, time_var=&#39;RECORD_TIME&#39;)</span>
-<span class="n">fig</span><span class="p">,</span><span class="n">axs</span> <span class="o">=</span> <span class="n">plotters</span><span class="o">.</span><span class="n">plot_all_variables</span><span class="p">(</span><span class="n">ds_pressure</span><span class="p">,</span> <span class="s1">&#39;sample&#39;</span><span class="p">)</span>
+<span class="c1">#fig, axs = plotters.plot_all_variables_against_time(ds_pressure, time_var='RECORD_TIME')</span>
+<span class="n">fig</span><span class="p">,</span><span class="n">axs</span> <span class="o">=</span> <span class="n">plotters</span><span class="o">.</span><span class="n">plot_all_variables</span><span class="p">(</span><span class="n">ds_pressure</span><span class="p">,</span> <span class="s1">'sample'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1439,7 +1616,7 @@ From the analysis, we determine that PRESSURE_DQZ and PRESSURE_PIES are identica
 </pre></div>
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Example usage</span>
-<span class="n">plotters</span><span class="o">.</span><span class="n">plot_histograms</span><span class="p">(</span><span class="n">ds_pressure</span><span class="p">,</span> <span class="s2">&quot;sample&quot;</span><span class="p">)</span>
+<span class="n">plotters</span><span class="o">.</span><span class="n">plot_histograms</span><span class="p">(</span><span class="n">ds_pressure</span><span class="p">,</span> <span class="s2">"sample"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1460,7 +1637,7 @@ From the analysis, we determine that PRESSURE_DQZ and PRESSURE_PIES are identica
 </pre></div>
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Example usage</span>
-<span class="n">fig</span><span class="p">,</span> <span class="n">axs</span> <span class="o">=</span> <span class="n">plotters</span><span class="o">.</span><span class="n">compare_pressure</span><span class="p">(</span><span class="n">ds_pressure</span><span class="p">,</span> <span class="p">[</span><span class="s1">&#39;PRESSURE_DQZ&#39;</span><span class="p">,</span> <span class="s1">&#39;PRESSURE_KLR&#39;</span><span class="p">],</span> <span class="s2">&quot;sample&quot;</span><span class="p">)</span>
+<span class="n">fig</span><span class="p">,</span> <span class="n">axs</span> <span class="o">=</span> <span class="n">plotters</span><span class="o">.</span><span class="n">compare_pressure</span><span class="p">(</span><span class="n">ds_pressure</span><span class="p">,</span> <span class="p">[</span><span class="s1">'PRESSURE_DQZ'</span><span class="p">,</span> <span class="s1">'PRESSURE_KLR'</span><span class="p">],</span> <span class="s2">"sample"</span><span class="p">)</span>
 <br/></pre></div>
 </div>
 </div>
@@ -1478,7 +1655,7 @@ From the analysis, we determine that PRESSURE_DQZ and PRESSURE_PIES are identica
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[11]:
 </pre></div>
 </div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">variables_to_compare</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;TRANSFER_PRESSURE&#39;</span><span class="p">,</span><span class="s1">&#39;AMBIENT_PRESSURE&#39;</span><span class="p">,</span><span class="s1">&#39;LOW_PRESSURE&#39;</span><span class="p">]</span>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">variables_to_compare</span><span class="o">=</span><span class="p">[</span><span class="s1">'TRANSFER_PRESSURE'</span><span class="p">,</span><span class="s1">'AMBIENT_PRESSURE'</span><span class="p">,</span><span class="s1">'LOW_PRESSURE'</span><span class="p">]</span>
 
 <span class="c1"># Example usage</span>
 <span class="n">fig</span><span class="p">,</span> <span class="n">axs</span> <span class="o">=</span> <span class="n">plotters</span><span class="o">.</span><span class="n">plot_AZA_pressure</span><span class="p">(</span><span class="n">ds_AZA</span><span class="p">,</span> <span class="n">variables_to_compare</span><span class="p">)</span>
@@ -1498,10 +1675,10 @@ From the analysis, we determine that PRESSURE_DQZ and PRESSURE_PIES are identica
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Plot all pressure variables in ds_AZA on the same axes with symbols and lines</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="mi">4</span><span class="p">))</span>
-<span class="n">pressure_vars</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;TRANSFER_PRESSURE&#39;</span><span class="p">,</span> <span class="s1">&#39;AMBIENT_PRESSURE&#39;</span><span class="p">,</span> <span class="s1">&#39;LOW_PRESSURE&#39;</span><span class="p">]</span>
-<span class="n">time_var</span> <span class="o">=</span> <span class="s1">&#39;SAMPLE_TIME&#39;</span>
+<span class="n">pressure_vars</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'TRANSFER_PRESSURE'</span><span class="p">,</span> <span class="s1">'AMBIENT_PRESSURE'</span><span class="p">,</span> <span class="s1">'LOW_PRESSURE'</span><span class="p">]</span>
+<span class="n">time_var</span> <span class="o">=</span> <span class="s1">'SAMPLE_TIME'</span>
 <span class="c1"># Define marker styles to cycle through</span>
-<span class="n">markers</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;o&#39;</span><span class="p">,</span> <span class="s1">&#39;v&#39;</span><span class="p">,</span> <span class="s1">&#39;s&#39;</span><span class="p">,</span> <span class="s1">&#39;D&#39;</span><span class="p">,</span> <span class="s1">&#39;^&#39;</span><span class="p">]</span>
+<span class="n">markers</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'o'</span><span class="p">,</span> <span class="s1">'v'</span><span class="p">,</span> <span class="s1">'s'</span><span class="p">,</span> <span class="s1">'D'</span><span class="p">,</span> <span class="s1">'^'</span><span class="p">]</span>
 
 <span class="k">for</span> <span class="n">idx</span><span class="p">,</span> <span class="n">var</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">pressure_vars</span><span class="p">):</span>
     <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
@@ -1509,13 +1686,13 @@ From the analysis, we determine that PRESSURE_DQZ and PRESSURE_PIES are identica
         <span class="n">ds_AZA</span><span class="p">[</span><span class="n">var</span><span class="p">],</span>
         <span class="n">label</span><span class="o">=</span><span class="n">var</span><span class="p">,</span>
         <span class="n">marker</span><span class="o">=</span><span class="n">markers</span><span class="p">[</span><span class="n">idx</span> <span class="o">%</span> <span class="nb">len</span><span class="p">(</span><span class="n">markers</span><span class="p">)],</span>
-        <span class="n">linestyle</span><span class="o">=</span><span class="s1">&#39;-&#39;</span><span class="p">,</span>
-        <span class="n">markerfacecolor</span><span class="o">=</span><span class="s1">&#39;none&#39;</span>
+        <span class="n">linestyle</span><span class="o">=</span><span class="s1">'-'</span><span class="p">,</span>
+        <span class="n">markerfacecolor</span><span class="o">=</span><span class="s1">'none'</span>
     <span class="p">)</span>
 
-<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">&#39;Pressure Variables in AZA&#39;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">&#39;Time&#39;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">&#39;Pressure (kPa)&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">'Pressure Variables in AZA'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">'Time'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">'Pressure (kPa)'</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="kc">True</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">gca</span><span class="p">()</span><span class="o">.</span><span class="n">invert_yaxis</span><span class="p">()</span>  <span class="c1"># Invert the y-axis</span>
@@ -1543,22 +1720,22 @@ From the analysis, we determine that PRESSURE_DQZ and PRESSURE_PIES are identica
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[13]:
 </pre></div>
 </div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Let&#39;s test the convertAZA function call to see what parameters are being passed</span>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Let's test the convertAZA function call to see what parameters are being passed</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">pathlib</span>
-<span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="s1">&#39;/Users/eddifying/Cloudfree/gitlab-cloudfree/fetchAZA&#39;</span><span class="p">)</span>
+<span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="s1">'/Users/eddifying/Cloudfree/gitlab-cloudfree/fetchAZA'</span><span class="p">)</span>
 
 <span class="kn">from</span><span class="w"> </span><span class="nn">fetchAZA</span><span class="w"> </span><span class="kn">import</span> <span class="n">convertAZA</span>
 
-<span class="c1"># Let&#39;s inspect the function signature</span>
+<span class="c1"># Let's inspect the function signature</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">inspect</span>
 <span class="n">sig</span> <span class="o">=</span> <span class="n">inspect</span><span class="o">.</span><span class="n">signature</span><span class="p">(</span><span class="n">convertAZA</span><span class="o">.</span><span class="n">convertAZA</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Function signature:&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Function signature:"</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">sig</span><span class="p">)</span>
 
-<span class="c1"># Let&#39;s see what the default values are</span>
+<span class="c1"># Let's see what the default values are</span>
 <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">param</span> <span class="ow">in</span> <span class="n">sig</span><span class="o">.</span><span class="n">parameters</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2">: default = </span><span class="si">{</span><span class="n">param</span><span class="o">.</span><span class="n">default</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2">: default = </span><span class="si">{</span><span class="n">param</span><span class="o">.</span><span class="n">default</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1586,32 +1763,32 @@ overwrite: default = None
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[14]:
 </pre></div>
 </div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Let&#39;s test a simplified call to see what&#39;s happening</span>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Let's test a simplified call to see what's happening</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
-<span class="n">data_path</span> <span class="o">=</span> <span class="s1">&#39;/Users/eddifying/Cloudfree/gitlab-cloudfree/fetchAZA/data&#39;</span>
-<span class="n">fn</span> <span class="o">=</span> <span class="s1">&#39;sample_data.csv&#39;</span>
+<span class="n">data_path</span> <span class="o">=</span> <span class="s1">'/Users/eddifying/Cloudfree/gitlab-cloudfree/fetchAZA/data'</span>
+<span class="n">fn</span> <span class="o">=</span> <span class="s1">'sample_data.csv'</span>
 
 <span class="c1"># Test the function call that should work</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Testing function call...&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;This should set overwrite=True and not prompt:&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Testing function call..."</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"This should set overwrite=True and not prompt:"</span><span class="p">)</span>
 
-<span class="c1"># Let&#39;s simulate the call that should not prompt</span>
+<span class="c1"># Let's simulate the call that should not prompt</span>
 <span class="n">test_call</span> <span class="o">=</span> <span class="p">{</span>
-    <span class="s1">&#39;data_path&#39;</span><span class="p">:</span> <span class="n">data_path</span><span class="p">,</span>
-    <span class="s1">&#39;fn&#39;</span><span class="p">:</span> <span class="n">fn</span><span class="p">,</span>
-    <span class="s1">&#39;STN&#39;</span><span class="p">:</span> <span class="s1">&#39;sample&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;deploy_date&#39;</span><span class="p">:</span> <span class="s1">&#39;2023-02-27&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;recovery_date&#39;</span><span class="p">:</span> <span class="s1">&#39;2023-03-08T08:00:00&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;latitude&#39;</span><span class="p">:</span> <span class="mf">26.5</span><span class="p">,</span>
-    <span class="s1">&#39;longitude&#39;</span><span class="p">:</span> <span class="o">-</span><span class="mf">76.75</span><span class="p">,</span>
-    <span class="s1">&#39;water_depth&#39;</span><span class="p">:</span> <span class="o">-</span><span class="mi">3800</span><span class="p">,</span>
-    <span class="s1">&#39;cleanup&#39;</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span>
-    <span class="s1">&#39;overwrite&#39;</span><span class="p">:</span> <span class="kc">True</span>
+    <span class="s1">'data_path'</span><span class="p">:</span> <span class="n">data_path</span><span class="p">,</span>
+    <span class="s1">'fn'</span><span class="p">:</span> <span class="n">fn</span><span class="p">,</span>
+    <span class="s1">'STN'</span><span class="p">:</span> <span class="s1">'sample'</span><span class="p">,</span>
+    <span class="s1">'deploy_date'</span><span class="p">:</span> <span class="s1">'2023-02-27'</span><span class="p">,</span>
+    <span class="s1">'recovery_date'</span><span class="p">:</span> <span class="s1">'2023-03-08T08:00:00'</span><span class="p">,</span>
+    <span class="s1">'latitude'</span><span class="p">:</span> <span class="mf">26.5</span><span class="p">,</span>
+    <span class="s1">'longitude'</span><span class="p">:</span> <span class="o">-</span><span class="mf">76.75</span><span class="p">,</span>
+    <span class="s1">'water_depth'</span><span class="p">:</span> <span class="o">-</span><span class="mi">3800</span><span class="p">,</span>
+    <span class="s1">'cleanup'</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span>
+    <span class="s1">'overwrite'</span><span class="p">:</span> <span class="kc">True</span>
 <span class="p">}</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Parameters that will be passed:&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Parameters that will be passed:"</span><span class="p">)</span>
 <span class="k">for</span> <span class="n">key</span><span class="p">,</span> <span class="n">value</span> <span class="ow">in</span> <span class="n">test_call</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  </span><span class="si">{</span><span class="n">key</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">value</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  </span><span class="si">{</span><span class="n">key</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">value</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1639,9 +1816,9 @@ Parameters that will be passed:
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[15]:
 </pre></div>
 </div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Let&#39;s test the save_dataset function directly to see if it&#39;s working</span>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Let's test the save_dataset function directly to see if it's working</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
-<span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="s1">&#39;/Users/eddifying/Cloudfree/gitlab-cloudfree/fetchAZA&#39;</span><span class="p">)</span>
+<span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="s1">'/Users/eddifying/Cloudfree/gitlab-cloudfree/fetchAZA'</span><span class="p">)</span>
 
 <span class="kn">from</span><span class="w"> </span><span class="nn">fetchAZA</span><span class="w"> </span><span class="kn">import</span> <span class="n">writers</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">xarray</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">xr</span>
@@ -1651,26 +1828,26 @@ Parameters that will be passed:
 
 <span class="c1"># Create a simple test datasety</span>
 <span class="n">test_ds</span> <span class="o">=</span> <span class="n">xr</span><span class="o">.</span><span class="n">Dataset</span><span class="p">({</span>
-    <span class="s1">&#39;test_var&#39;</span><span class="p">:</span> <span class="p">([</span><span class="s1">&#39;time&#39;</span><span class="p">],</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">rand</span><span class="p">(</span><span class="mi">5</span><span class="p">))</span>
-<span class="p">},</span> <span class="n">coords</span><span class="o">=</span><span class="p">{</span><span class="s1">&#39;time&#39;</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">5</span><span class="p">)})</span>
+    <span class="s1">'test_var'</span><span class="p">:</span> <span class="p">([</span><span class="s1">'time'</span><span class="p">],</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">rand</span><span class="p">(</span><span class="mi">5</span><span class="p">))</span>
+<span class="p">},</span> <span class="n">coords</span><span class="o">=</span><span class="p">{</span><span class="s1">'time'</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">5</span><span class="p">)})</span>
 
 <span class="c1"># Create a temporary file</span>
-<span class="k">with</span> <span class="n">tempfile</span><span class="o">.</span><span class="n">NamedTemporaryFile</span><span class="p">(</span><span class="n">suffix</span><span class="o">=</span><span class="s1">&#39;.nc&#39;</span><span class="p">,</span> <span class="n">delete</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="k">as</span> <span class="n">tmp</span><span class="p">:</span>
+<span class="k">with</span> <span class="n">tempfile</span><span class="o">.</span><span class="n">NamedTemporaryFile</span><span class="p">(</span><span class="n">suffix</span><span class="o">=</span><span class="s1">'.nc'</span><span class="p">,</span> <span class="n">delete</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="k">as</span> <span class="n">tmp</span><span class="p">:</span>
     <span class="n">tmp_file</span> <span class="o">=</span> <span class="n">tmp</span><span class="o">.</span><span class="n">name</span>
 
 <span class="c1"># Save it once</span>
 <span class="n">result1</span> <span class="o">=</span> <span class="n">writers</span><span class="o">.</span><span class="n">save_dataset</span><span class="p">(</span><span class="n">test_ds</span><span class="p">,</span> <span class="n">tmp_file</span><span class="p">,</span> <span class="n">overwrite</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;First save result: </span><span class="si">{</span><span class="n">result1</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;File exists: </span><span class="si">{</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">exists</span><span class="p">(</span><span class="n">tmp_file</span><span class="p">)</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"First save result: </span><span class="si">{</span><span class="n">result1</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"File exists: </span><span class="si">{</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">exists</span><span class="p">(</span><span class="n">tmp_file</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
 <span class="c1"># Try to save again with overwrite=True (should not prompt)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Testing overwrite=True (should not prompt)...&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Testing overwrite=True (should not prompt)..."</span><span class="p">)</span>
 <span class="n">result2</span> <span class="o">=</span> <span class="n">writers</span><span class="o">.</span><span class="n">save_dataset</span><span class="p">(</span><span class="n">test_ds</span><span class="p">,</span> <span class="n">tmp_file</span><span class="p">,</span> <span class="n">overwrite</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Second save result: </span><span class="si">{</span><span class="n">result2</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Second save result: </span><span class="si">{</span><span class="n">result2</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
 <span class="c1"># Clean up</span>
 <span class="n">os</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="n">tmp_file</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Test completed&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Test completed"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
